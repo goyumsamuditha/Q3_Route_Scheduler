@@ -20,7 +20,8 @@ def run_ga_engine(n_nodes, population_size, penalty_value, vehicle_capacity, veh
         fitness_scores = np.array([
             ga.calculate_fitness(
                 ga.decode_chromosome(chrom, matrices),
-                matrices['order_values'], df['Priority_Level'].to_numpy(), matrices['cargo_weights']
+                matrices['order_values'], df['Priority_Level'].to_numpy(), matrices['cargo_weights'],
+                matrices['time_cost_matrix']
             ) for chrom in population
         ])
 
@@ -62,7 +63,15 @@ def run_ga_engine(n_nodes, population_size, penalty_value, vehicle_capacity, veh
 
     execution_time = time.time() - start_time
 
-    best_idx = np.argmax(fitness_scores)
+    # Re-score the final population (it may have been replaced after the last scoring step)
+    final_scores = np.array([
+        ga.calculate_fitness(
+            ga.decode_chromosome(chrom, matrices),
+            matrices['order_values'], df['Priority_Level'].to_numpy(), matrices['cargo_weights'],
+            matrices['time_cost_matrix']
+        ) for chrom in population
+    ])
+    best_idx = np.argmax(final_scores)
     best_chromosome = population[best_idx]
     best_routes = ga.decode_chromosome(best_chromosome, matrices)
 
@@ -72,7 +81,7 @@ def run_ga_engine(n_nodes, population_size, penalty_value, vehicle_capacity, veh
 
     return {
         'history': history, 'best_routes': best_routes, 'deferred_nodes': deferred_nodes,
-        'execution_time': execution_time, 'fitness_score': float(history[-1]),
+        'execution_time': execution_time, 'fitness_score': float(final_scores[best_idx]),
         'actual_revenue': actual_revenue, 'generations_run': generation + 1
     }
 
@@ -104,67 +113,65 @@ class GAEngine:
         return np.array(population)
 
     def decode_chromosome(self, chromosome, matrices):
-        """logic to decode a chromosome into a list of routes"""
-        
-        routes = []
-        current_vehicle_id = 0
-        current_time = 0
-        current_load = 0
-        current_route = [0]  # Start with the depot (node 0)
-        fleet_exhausted = False  # tracks whether we ran out of vehicles mid-chromosome
-        # pull required arrays from matrices
-        cargo_weights = matrices['cargo_weights']
-        time_cost = matrices['time_cost_matrix']
-        service = matrices['service_times']
-        
+        """Decode a permutation into routes (first-fit), enforcing capacity, time windows and shift length.
+
+        Assumptions (kept identical to the MIP model):
+        - a vehicle leaves the depot just in time to reach its first customer at the start of that
+          customer's delivery window, so the first leg never causes a window violation;
+        - waiting for a window to open does not count toward the shift limit;
+        - the shift limit covers travel + service + the return leg to the depot.
+        """
+        cargo = matrices['cargo_weights']
+        tc = matrices['time_cost_matrix']
+        svc = matrices['service_times']
+        ws = matrices['window_starts']
+        we = matrices['window_ends']
+        nv = len(self.vehicle_capacity)
+
+        routes = [[0] for _ in range(nv)]
+        load = [0.0] * nv        # kg carried
+        dur = [0.0] * nv         # travel + service minutes (excludes waiting)
+        clock = [0.0] * nv       # clock time after finishing the last stop
+        last = [0] * nv          # last node visited
+
         for node in chromosome:
             if node == 0:
-                continue  # Skip depot in the chromosome
-                
-            cap = self.vehicle_capacity[current_vehicle_id]
-            limit = self.vehicle_shifts_min[current_vehicle_id]
-        
-            if (current_load + cargo_weights[node] <= cap and
-                current_time + service[node] + time_cost[current_route[-1], node] <= limit):
-                
-                current_load += cargo_weights[node]
-                current_time += service[node] + time_cost[current_route[-1], node]
-                current_route.append(node)
-            else:
-                routes.append(current_route + [0])  # Return to depot
-                current_vehicle_id += 1
-                if current_vehicle_id >= len(self.vehicle_capacity):
-                    fleet_exhausted = True
-                    break  # No more vehicles available
-                
-                current_load = cargo_weights[node]
-                current_time = service[node] + time_cost[0, node]
-                current_route = [0, node]  # Start new route from depot
-        
-        if not fleet_exhausted:
-            routes.append(current_route + [0])  # Append the last route returning to depot
-        return routes
+                continue
+            for v in range(nv):
+                if load[v] + cargo[node] > self.vehicle_capacity[v]:
+                    continue
+                if last[v] == 0:
+                    depart = max(0.0, ws[node] - tc[0, node])
+                    arrive = depart + tc[0, node]
+                else:
+                    arrive = clock[v] + tc[last[v], node]
+                start = max(arrive, ws[node])
+                if start > we[node]:
+                    continue                      # would miss the delivery window
+                new_dur = dur[v] + tc[last[v], node] + svc[node]
+                if new_dur + tc[node, 0] > self.vehicle_shifts_min[v]:
+                    continue                      # shift limit (including return) exceeded
+                routes[v].append(node)
+                load[v] += cargo[node]
+                dur[v] = new_dur
+                clock[v] = start + svc[node]
+                last[v] = node
+                break                             # first vehicle that fits takes the order
+            # if no vehicle fits, the order stays unserved (deferred)
 
-    def calculate_fitness(self, decoded_routes, order_values, priorities, cargo_weights):
-        """logic to calculate fitness of a chromosome based on decoded routes"""
-        route_nodes = [node for route in decoded_routes for node in route if node != 0]
-        fitness = sum(order_values[node] for node in route_nodes)
-        
-        all_nodes = range(len(order_values))
-        missed_nodes = [n for n in all_nodes if n not in route_nodes and n != 0]
-        for n in missed_nodes:
-            if priorities[n] == 5:
-                fitness -= self.penalty_value
-                
-        infeasible_penalty = 1000000    
-        for vehicle_idx, route in enumerate(decoded_routes):
-            total_load = sum(cargo_weights[n] for n in route)
-            capacity = self.vehicle_capacity[min(vehicle_idx, len(self.vehicle_capacity)-1)]
-            if total_load > capacity: 
-                fitness -= infeasible_penalty 
-                
+        return [r + [0] for r in routes if len(r) > 1]
+
+    def calculate_fitness(self, decoded_routes, order_values, priorities, cargo_weights, time_cost):
+        """Fitness = value collected - travel cost - penalty for each unserved priority-5 order.
+        Same objective as the MIP, so the two methods are directly comparable."""
+        served = [n for r in decoded_routes for n in r if n != 0]
+        fitness = float(sum(order_values[n] for n in served))
+        fitness -= float(sum(time_cost[r[i], r[i + 1]] for r in decoded_routes for i in range(len(r) - 1)))
+        served_set = set(served)
+        fitness -= self.penalty_value * sum(
+            1 for n in range(1, len(order_values)) if priorities[n] == 5 and n not in served_set)
         return fitness
-    
+
     def tournament_selection(self, population, fitness_scores, tournament_size=3):
         """logic to perform tournament selection and return a selected parent"""
         contender_idx = np.random.choice(len(population), size=tournament_size, replace=False)
