@@ -4211,13 +4211,13 @@ OBJ: - 28.312168964 route_0_10_0 - 28.312168964 route_0_10_1
  + 31400 select_11_19 + 31400 select_11_2 + 31400 select_11_3
  + 31400 select_11_4 + 31400 select_11_5 + 31400 select_11_6
  + 31400 select_11_7 + 31400 select_11_8 + 31400 select_11_9
- + 59000 select_12_0 + 59000 select_12_1 + 59000 select_12_10
- + 59000 select_12_11 + 59000 select_12_12 + 59000 select_12_13
- + 59000 select_12_14 + 59000 select_12_15 + 59000 select_12_16
- + 59000 select_12_17 + 59000 select_12_18 + 59000 select_12_19
- + 59000 select_12_2 + 59000 select_12_3 + 59000 select_12_4
- + 59000 select_12_5 + 59000 select_12_6 + 59000 select_12_7
- + 59000 select_12_8 + 59000 select_12_9 + 28200 select_13_0
+ + 29500 select_12_0 + 29500 select_12_1 + 29500 select_12_10
+ + 29500 select_12_11 + 29500 select_12_12 + 29500 select_12_13
+ + 29500 select_12_14 + 29500 select_12_15 + 29500 select_12_16
+ + 29500 select_12_17 + 29500 select_12_18 + 29500 select_12_19
+ + 29500 select_12_2 + 29500 select_12_3 + 29500 select_12_4
+ + 29500 select_12_5 + 29500 select_12_6 + 29500 select_12_7
+ + 29500 select_12_8 + 29500 select_12_9 + 28200 select_13_0
  + 28200 select_13_1 + 28200 select_13_10 + 28200 select_13_11
  + 28200 select_13_12 + 28200 select_13_13 + 28200 select_13_14
  + 28200 select_13_15 + 28200 select_13_16 + 28200 select_13_17
@@ -4328,132 +4328,122 @@ At_least_one_vehicle_leaves_depot: select_0_0 + select_0_1 + select_0_10
  + select_0_16 + select_0_17 + select_0_18 + select_0_19 + select_0_2
  + select_0_3 + select_0_4 + select_0_5 + select_0_6 + select_0_7 + select_0_8
  + select_0_9 >= 1
-Capacity_Veh_0: 909 select_10_0 + 2004 select_11_0 + 2129.02129 select_12_0
- + 2275 select_13_0 + 949 select_14_0 + 1818 select_15_0 + 1979 select_16_0
+Capacity_Veh_0: 909 select_10_0 + 2004 select_11_0 + 2129 select_12_0
+ + 2275 select_13_0 + 949 select_14_0 + 1766 select_15_0 + 1979 select_16_0
  + 912 select_17_0 + 1766 select_18_0 + 1425 select_19_0 + 969 select_1_0
  + 955 select_20_0 + 1564 select_2_0 + 889 select_3_0 + 2269 select_4_0
  + 907 select_5_0 + 1340 select_6_0 + 1608 select_7_0 + 871 select_8_0
  + 1870 select_9_0 <= 3000
-Capacity_Veh_1: 909 select_10_1 + 2004 select_11_1 + 2129.02129 select_12_1
- + 2275 select_13_1 + 949 select_14_1 + 1818 select_15_1 + 1979 select_16_1
+Capacity_Veh_1: 909 select_10_1 + 2004 select_11_1 + 2129 select_12_1
+ + 2275 select_13_1 + 949 select_14_1 + 1766 select_15_1 + 1979 select_16_1
  + 912 select_17_1 + 1766 select_18_1 + 1425 select_19_1 + 969 select_1_1
  + 955 select_20_1 + 1564 select_2_1 + 889 select_3_1 + 2269 select_4_1
  + 907 select_5_1 + 1340 select_6_1 + 1608 select_7_1 + 871 select_8_1
  + 1870 select_9_1 <= 3000
-Capacity_Veh_10: 909 select_10_10 + 2004 select_11_10
- + 2129.02129 select_12_10 + 2275 select_13_10 + 949 select_14_10
- + 1818 select_15_10 + 1979 select_16_10 + 912 select_17_10
- + 1766 select_18_10 + 1425 select_19_10 + 969 select_1_10 + 955 select_20_10
- + 1564 select_2_10 + 889 select_3_10 + 2269 select_4_10 + 907 select_5_10
- + 1340 select_6_10 + 1608 select_7_10 + 871 select_8_10 + 1870 select_9_10
- <= 8000
-Capacity_Veh_11: 909 select_10_11 + 2004 select_11_11
- + 2129.02129 select_12_11 + 2275 select_13_11 + 949 select_14_11
- + 1818 select_15_11 + 1979 select_16_11 + 912 select_17_11
- + 1766 select_18_11 + 1425 select_19_11 + 969 select_1_11 + 955 select_20_11
- + 1564 select_2_11 + 889 select_3_11 + 2269 select_4_11 + 907 select_5_11
- + 1340 select_6_11 + 1608 select_7_11 + 871 select_8_11 + 1870 select_9_11
- <= 3000
-Capacity_Veh_12: 909 select_10_12 + 2004 select_11_12
- + 2129.02129 select_12_12 + 2275 select_13_12 + 949 select_14_12
- + 1818 select_15_12 + 1979 select_16_12 + 912 select_17_12
- + 1766 select_18_12 + 1425 select_19_12 + 969 select_1_12 + 955 select_20_12
- + 1564 select_2_12 + 889 select_3_12 + 2269 select_4_12 + 907 select_5_12
- + 1340 select_6_12 + 1608 select_7_12 + 871 select_8_12 + 1870 select_9_12
- <= 3000
-Capacity_Veh_13: 909 select_10_13 + 2004 select_11_13
- + 2129.02129 select_12_13 + 2275 select_13_13 + 949 select_14_13
- + 1818 select_15_13 + 1979 select_16_13 + 912 select_17_13
- + 1766 select_18_13 + 1425 select_19_13 + 969 select_1_13 + 955 select_20_13
- + 1564 select_2_13 + 889 select_3_13 + 2269 select_4_13 + 907 select_5_13
- + 1340 select_6_13 + 1608 select_7_13 + 871 select_8_13 + 1870 select_9_13
- <= 3000
-Capacity_Veh_14: 909 select_10_14 + 2004 select_11_14
- + 2129.02129 select_12_14 + 2275 select_13_14 + 949 select_14_14
- + 1818 select_15_14 + 1979 select_16_14 + 912 select_17_14
- + 1766 select_18_14 + 1425 select_19_14 + 969 select_1_14 + 955 select_20_14
- + 1564 select_2_14 + 889 select_3_14 + 2269 select_4_14 + 907 select_5_14
- + 1340 select_6_14 + 1608 select_7_14 + 871 select_8_14 + 1870 select_9_14
- <= 5000
-Capacity_Veh_15: 909 select_10_15 + 2004 select_11_15
- + 2129.02129 select_12_15 + 2275 select_13_15 + 949 select_14_15
- + 1818 select_15_15 + 1979 select_16_15 + 912 select_17_15
- + 1766 select_18_15 + 1425 select_19_15 + 969 select_1_15 + 955 select_20_15
- + 1564 select_2_15 + 889 select_3_15 + 2269 select_4_15 + 907 select_5_15
- + 1340 select_6_15 + 1608 select_7_15 + 871 select_8_15 + 1870 select_9_15
- <= 5000
-Capacity_Veh_16: 909 select_10_16 + 2004 select_11_16
- + 2129.02129 select_12_16 + 2275 select_13_16 + 949 select_14_16
- + 1818 select_15_16 + 1979 select_16_16 + 912 select_17_16
- + 1766 select_18_16 + 1425 select_19_16 + 969 select_1_16 + 955 select_20_16
- + 1564 select_2_16 + 889 select_3_16 + 2269 select_4_16 + 907 select_5_16
- + 1340 select_6_16 + 1608 select_7_16 + 871 select_8_16 + 1870 select_9_16
- <= 8000
-Capacity_Veh_17: 909 select_10_17 + 2004 select_11_17
- + 2129.02129 select_12_17 + 2275 select_13_17 + 949 select_14_17
- + 1818 select_15_17 + 1979 select_16_17 + 912 select_17_17
- + 1766 select_18_17 + 1425 select_19_17 + 969 select_1_17 + 955 select_20_17
- + 1564 select_2_17 + 889 select_3_17 + 2269 select_4_17 + 907 select_5_17
- + 1340 select_6_17 + 1608 select_7_17 + 871 select_8_17 + 1870 select_9_17
- <= 8000
-Capacity_Veh_18: 909 select_10_18 + 2004 select_11_18
- + 2129.02129 select_12_18 + 2275 select_13_18 + 949 select_14_18
- + 1818 select_15_18 + 1979 select_16_18 + 912 select_17_18
- + 1766 select_18_18 + 1425 select_19_18 + 969 select_1_18 + 955 select_20_18
- + 1564 select_2_18 + 889 select_3_18 + 2269 select_4_18 + 907 select_5_18
- + 1340 select_6_18 + 1608 select_7_18 + 871 select_8_18 + 1870 select_9_18
- <= 5000
-Capacity_Veh_19: 909 select_10_19 + 2004 select_11_19
- + 2129.02129 select_12_19 + 2275 select_13_19 + 949 select_14_19
- + 1818 select_15_19 + 1979 select_16_19 + 912 select_17_19
- + 1766 select_18_19 + 1425 select_19_19 + 969 select_1_19 + 955 select_20_19
- + 1564 select_2_19 + 889 select_3_19 + 2269 select_4_19 + 907 select_5_19
- + 1340 select_6_19 + 1608 select_7_19 + 871 select_8_19 + 1870 select_9_19
- <= 3000
-Capacity_Veh_2: 909 select_10_2 + 2004 select_11_2 + 2129.02129 select_12_2
- + 2275 select_13_2 + 949 select_14_2 + 1818 select_15_2 + 1979 select_16_2
+Capacity_Veh_10: 909 select_10_10 + 2004 select_11_10 + 2129 select_12_10
+ + 2275 select_13_10 + 949 select_14_10 + 1766 select_15_10
+ + 1979 select_16_10 + 912 select_17_10 + 1766 select_18_10
+ + 1425 select_19_10 + 969 select_1_10 + 955 select_20_10 + 1564 select_2_10
+ + 889 select_3_10 + 2269 select_4_10 + 907 select_5_10 + 1340 select_6_10
+ + 1608 select_7_10 + 871 select_8_10 + 1870 select_9_10 <= 8000
+Capacity_Veh_11: 909 select_10_11 + 2004 select_11_11 + 2129 select_12_11
+ + 2275 select_13_11 + 949 select_14_11 + 1766 select_15_11
+ + 1979 select_16_11 + 912 select_17_11 + 1766 select_18_11
+ + 1425 select_19_11 + 969 select_1_11 + 955 select_20_11 + 1564 select_2_11
+ + 889 select_3_11 + 2269 select_4_11 + 907 select_5_11 + 1340 select_6_11
+ + 1608 select_7_11 + 871 select_8_11 + 1870 select_9_11 <= 3000
+Capacity_Veh_12: 909 select_10_12 + 2004 select_11_12 + 2129 select_12_12
+ + 2275 select_13_12 + 949 select_14_12 + 1766 select_15_12
+ + 1979 select_16_12 + 912 select_17_12 + 1766 select_18_12
+ + 1425 select_19_12 + 969 select_1_12 + 955 select_20_12 + 1564 select_2_12
+ + 889 select_3_12 + 2269 select_4_12 + 907 select_5_12 + 1340 select_6_12
+ + 1608 select_7_12 + 871 select_8_12 + 1870 select_9_12 <= 3000
+Capacity_Veh_13: 909 select_10_13 + 2004 select_11_13 + 2129 select_12_13
+ + 2275 select_13_13 + 949 select_14_13 + 1766 select_15_13
+ + 1979 select_16_13 + 912 select_17_13 + 1766 select_18_13
+ + 1425 select_19_13 + 969 select_1_13 + 955 select_20_13 + 1564 select_2_13
+ + 889 select_3_13 + 2269 select_4_13 + 907 select_5_13 + 1340 select_6_13
+ + 1608 select_7_13 + 871 select_8_13 + 1870 select_9_13 <= 3000
+Capacity_Veh_14: 909 select_10_14 + 2004 select_11_14 + 2129 select_12_14
+ + 2275 select_13_14 + 949 select_14_14 + 1766 select_15_14
+ + 1979 select_16_14 + 912 select_17_14 + 1766 select_18_14
+ + 1425 select_19_14 + 969 select_1_14 + 955 select_20_14 + 1564 select_2_14
+ + 889 select_3_14 + 2269 select_4_14 + 907 select_5_14 + 1340 select_6_14
+ + 1608 select_7_14 + 871 select_8_14 + 1870 select_9_14 <= 5000
+Capacity_Veh_15: 909 select_10_15 + 2004 select_11_15 + 2129 select_12_15
+ + 2275 select_13_15 + 949 select_14_15 + 1766 select_15_15
+ + 1979 select_16_15 + 912 select_17_15 + 1766 select_18_15
+ + 1425 select_19_15 + 969 select_1_15 + 955 select_20_15 + 1564 select_2_15
+ + 889 select_3_15 + 2269 select_4_15 + 907 select_5_15 + 1340 select_6_15
+ + 1608 select_7_15 + 871 select_8_15 + 1870 select_9_15 <= 5000
+Capacity_Veh_16: 909 select_10_16 + 2004 select_11_16 + 2129 select_12_16
+ + 2275 select_13_16 + 949 select_14_16 + 1766 select_15_16
+ + 1979 select_16_16 + 912 select_17_16 + 1766 select_18_16
+ + 1425 select_19_16 + 969 select_1_16 + 955 select_20_16 + 1564 select_2_16
+ + 889 select_3_16 + 2269 select_4_16 + 907 select_5_16 + 1340 select_6_16
+ + 1608 select_7_16 + 871 select_8_16 + 1870 select_9_16 <= 8000
+Capacity_Veh_17: 909 select_10_17 + 2004 select_11_17 + 2129 select_12_17
+ + 2275 select_13_17 + 949 select_14_17 + 1766 select_15_17
+ + 1979 select_16_17 + 912 select_17_17 + 1766 select_18_17
+ + 1425 select_19_17 + 969 select_1_17 + 955 select_20_17 + 1564 select_2_17
+ + 889 select_3_17 + 2269 select_4_17 + 907 select_5_17 + 1340 select_6_17
+ + 1608 select_7_17 + 871 select_8_17 + 1870 select_9_17 <= 8000
+Capacity_Veh_18: 909 select_10_18 + 2004 select_11_18 + 2129 select_12_18
+ + 2275 select_13_18 + 949 select_14_18 + 1766 select_15_18
+ + 1979 select_16_18 + 912 select_17_18 + 1766 select_18_18
+ + 1425 select_19_18 + 969 select_1_18 + 955 select_20_18 + 1564 select_2_18
+ + 889 select_3_18 + 2269 select_4_18 + 907 select_5_18 + 1340 select_6_18
+ + 1608 select_7_18 + 871 select_8_18 + 1870 select_9_18 <= 5000
+Capacity_Veh_19: 909 select_10_19 + 2004 select_11_19 + 2129 select_12_19
+ + 2275 select_13_19 + 949 select_14_19 + 1766 select_15_19
+ + 1979 select_16_19 + 912 select_17_19 + 1766 select_18_19
+ + 1425 select_19_19 + 969 select_1_19 + 955 select_20_19 + 1564 select_2_19
+ + 889 select_3_19 + 2269 select_4_19 + 907 select_5_19 + 1340 select_6_19
+ + 1608 select_7_19 + 871 select_8_19 + 1870 select_9_19 <= 3000
+Capacity_Veh_2: 909 select_10_2 + 2004 select_11_2 + 2129 select_12_2
+ + 2275 select_13_2 + 949 select_14_2 + 1766 select_15_2 + 1979 select_16_2
  + 912 select_17_2 + 1766 select_18_2 + 1425 select_19_2 + 969 select_1_2
  + 955 select_20_2 + 1564 select_2_2 + 889 select_3_2 + 2269 select_4_2
  + 907 select_5_2 + 1340 select_6_2 + 1608 select_7_2 + 871 select_8_2
  + 1870 select_9_2 <= 5000
-Capacity_Veh_3: 909 select_10_3 + 2004 select_11_3 + 2129.02129 select_12_3
- + 2275 select_13_3 + 949 select_14_3 + 1818 select_15_3 + 1979 select_16_3
+Capacity_Veh_3: 909 select_10_3 + 2004 select_11_3 + 2129 select_12_3
+ + 2275 select_13_3 + 949 select_14_3 + 1766 select_15_3 + 1979 select_16_3
  + 912 select_17_3 + 1766 select_18_3 + 1425 select_19_3 + 969 select_1_3
  + 955 select_20_3 + 1564 select_2_3 + 889 select_3_3 + 2269 select_4_3
  + 907 select_5_3 + 1340 select_6_3 + 1608 select_7_3 + 871 select_8_3
  + 1870 select_9_3 <= 5000
-Capacity_Veh_4: 909 select_10_4 + 2004 select_11_4 + 2129.02129 select_12_4
- + 2275 select_13_4 + 949 select_14_4 + 1818 select_15_4 + 1979 select_16_4
+Capacity_Veh_4: 909 select_10_4 + 2004 select_11_4 + 2129 select_12_4
+ + 2275 select_13_4 + 949 select_14_4 + 1766 select_15_4 + 1979 select_16_4
  + 912 select_17_4 + 1766 select_18_4 + 1425 select_19_4 + 969 select_1_4
  + 955 select_20_4 + 1564 select_2_4 + 889 select_3_4 + 2269 select_4_4
  + 907 select_5_4 + 1340 select_6_4 + 1608 select_7_4 + 871 select_8_4
  + 1870 select_9_4 <= 8000
-Capacity_Veh_5: 909 select_10_5 + 2004 select_11_5 + 2129.02129 select_12_5
- + 2275 select_13_5 + 949 select_14_5 + 1818 select_15_5 + 1979 select_16_5
+Capacity_Veh_5: 909 select_10_5 + 2004 select_11_5 + 2129 select_12_5
+ + 2275 select_13_5 + 949 select_14_5 + 1766 select_15_5 + 1979 select_16_5
  + 912 select_17_5 + 1766 select_18_5 + 1425 select_19_5 + 969 select_1_5
  + 955 select_20_5 + 1564 select_2_5 + 889 select_3_5 + 2269 select_4_5
  + 907 select_5_5 + 1340 select_6_5 + 1608 select_7_5 + 871 select_8_5
  + 1870 select_9_5 <= 8000
-Capacity_Veh_6: 909 select_10_6 + 2004 select_11_6 + 2129.02129 select_12_6
- + 2275 select_13_6 + 949 select_14_6 + 1818 select_15_6 + 1979 select_16_6
+Capacity_Veh_6: 909 select_10_6 + 2004 select_11_6 + 2129 select_12_6
+ + 2275 select_13_6 + 949 select_14_6 + 1766 select_15_6 + 1979 select_16_6
  + 912 select_17_6 + 1766 select_18_6 + 1425 select_19_6 + 969 select_1_6
  + 955 select_20_6 + 1564 select_2_6 + 889 select_3_6 + 2269 select_4_6
  + 907 select_5_6 + 1340 select_6_6 + 1608 select_7_6 + 871 select_8_6
  + 1870 select_9_6 <= 5000
-Capacity_Veh_7: 909 select_10_7 + 2004 select_11_7 + 2129.02129 select_12_7
- + 2275 select_13_7 + 949 select_14_7 + 1818 select_15_7 + 1979 select_16_7
+Capacity_Veh_7: 909 select_10_7 + 2004 select_11_7 + 2129 select_12_7
+ + 2275 select_13_7 + 949 select_14_7 + 1766 select_15_7 + 1979 select_16_7
  + 912 select_17_7 + 1766 select_18_7 + 1425 select_19_7 + 969 select_1_7
  + 955 select_20_7 + 1564 select_2_7 + 889 select_3_7 + 2269 select_4_7
  + 907 select_5_7 + 1340 select_6_7 + 1608 select_7_7 + 871 select_8_7
  + 1870 select_9_7 <= 3000
-Capacity_Veh_8: 909 select_10_8 + 2004 select_11_8 + 2129.02129 select_12_8
- + 2275 select_13_8 + 949 select_14_8 + 1818 select_15_8 + 1979 select_16_8
+Capacity_Veh_8: 909 select_10_8 + 2004 select_11_8 + 2129 select_12_8
+ + 2275 select_13_8 + 949 select_14_8 + 1766 select_15_8 + 1979 select_16_8
  + 912 select_17_8 + 1766 select_18_8 + 1425 select_19_8 + 969 select_1_8
  + 955 select_20_8 + 1564 select_2_8 + 889 select_3_8 + 2269 select_4_8
  + 907 select_5_8 + 1340 select_6_8 + 1608 select_7_8 + 871 select_8_8
  + 1870 select_9_8 <= 3000
-Capacity_Veh_9: 909 select_10_9 + 2004 select_11_9 + 2129.02129 select_12_9
- + 2275 select_13_9 + 949 select_14_9 + 1818 select_15_9 + 1979 select_16_9
+Capacity_Veh_9: 909 select_10_9 + 2004 select_11_9 + 2129 select_12_9
+ + 2275 select_13_9 + 949 select_14_9 + 1766 select_15_9 + 1979 select_16_9
  + 912 select_17_9 + 1766 select_18_9 + 1425 select_19_9 + 969 select_1_9
  + 955 select_20_9 + 1564 select_2_9 + 889 select_3_9 + 2269 select_4_9
  + 907 select_5_9 + 1340 select_6_9 + 1608 select_7_9 + 871 select_8_9
@@ -8878,6 +8868,106 @@ Leave_order_9_vehicle_9: route_9_0_9 + route_9_10_9 + route_9_11_9
  + route_9_17_9 + route_9_18_9 + route_9_19_9 + route_9_1_9 + route_9_20_9
  + route_9_2_9 + route_9_3_9 + route_9_4_9 + route_9_5_9 + route_9_6_9
  + route_9_7_9 + route_9_8_9 - select_9_9 = 0
+Serve_once_1: select_1_0 + select_1_1 + select_1_10 + select_1_11
+ + select_1_12 + select_1_13 + select_1_14 + select_1_15 + select_1_16
+ + select_1_17 + select_1_18 + select_1_19 + select_1_2 + select_1_3
+ + select_1_4 + select_1_5 + select_1_6 + select_1_7 + select_1_8 + select_1_9
+ <= 1
+Serve_once_10: select_10_0 + select_10_1 + select_10_10 + select_10_11
+ + select_10_12 + select_10_13 + select_10_14 + select_10_15 + select_10_16
+ + select_10_17 + select_10_18 + select_10_19 + select_10_2 + select_10_3
+ + select_10_4 + select_10_5 + select_10_6 + select_10_7 + select_10_8
+ + select_10_9 <= 1
+Serve_once_11: select_11_0 + select_11_1 + select_11_10 + select_11_11
+ + select_11_12 + select_11_13 + select_11_14 + select_11_15 + select_11_16
+ + select_11_17 + select_11_18 + select_11_19 + select_11_2 + select_11_3
+ + select_11_4 + select_11_5 + select_11_6 + select_11_7 + select_11_8
+ + select_11_9 <= 1
+Serve_once_12: select_12_0 + select_12_1 + select_12_10 + select_12_11
+ + select_12_12 + select_12_13 + select_12_14 + select_12_15 + select_12_16
+ + select_12_17 + select_12_18 + select_12_19 + select_12_2 + select_12_3
+ + select_12_4 + select_12_5 + select_12_6 + select_12_7 + select_12_8
+ + select_12_9 <= 1
+Serve_once_13: select_13_0 + select_13_1 + select_13_10 + select_13_11
+ + select_13_12 + select_13_13 + select_13_14 + select_13_15 + select_13_16
+ + select_13_17 + select_13_18 + select_13_19 + select_13_2 + select_13_3
+ + select_13_4 + select_13_5 + select_13_6 + select_13_7 + select_13_8
+ + select_13_9 <= 1
+Serve_once_14: select_14_0 + select_14_1 + select_14_10 + select_14_11
+ + select_14_12 + select_14_13 + select_14_14 + select_14_15 + select_14_16
+ + select_14_17 + select_14_18 + select_14_19 + select_14_2 + select_14_3
+ + select_14_4 + select_14_5 + select_14_6 + select_14_7 + select_14_8
+ + select_14_9 <= 1
+Serve_once_15: select_15_0 + select_15_1 + select_15_10 + select_15_11
+ + select_15_12 + select_15_13 + select_15_14 + select_15_15 + select_15_16
+ + select_15_17 + select_15_18 + select_15_19 + select_15_2 + select_15_3
+ + select_15_4 + select_15_5 + select_15_6 + select_15_7 + select_15_8
+ + select_15_9 <= 1
+Serve_once_16: select_16_0 + select_16_1 + select_16_10 + select_16_11
+ + select_16_12 + select_16_13 + select_16_14 + select_16_15 + select_16_16
+ + select_16_17 + select_16_18 + select_16_19 + select_16_2 + select_16_3
+ + select_16_4 + select_16_5 + select_16_6 + select_16_7 + select_16_8
+ + select_16_9 <= 1
+Serve_once_17: select_17_0 + select_17_1 + select_17_10 + select_17_11
+ + select_17_12 + select_17_13 + select_17_14 + select_17_15 + select_17_16
+ + select_17_17 + select_17_18 + select_17_19 + select_17_2 + select_17_3
+ + select_17_4 + select_17_5 + select_17_6 + select_17_7 + select_17_8
+ + select_17_9 <= 1
+Serve_once_18: select_18_0 + select_18_1 + select_18_10 + select_18_11
+ + select_18_12 + select_18_13 + select_18_14 + select_18_15 + select_18_16
+ + select_18_17 + select_18_18 + select_18_19 + select_18_2 + select_18_3
+ + select_18_4 + select_18_5 + select_18_6 + select_18_7 + select_18_8
+ + select_18_9 <= 1
+Serve_once_19: select_19_0 + select_19_1 + select_19_10 + select_19_11
+ + select_19_12 + select_19_13 + select_19_14 + select_19_15 + select_19_16
+ + select_19_17 + select_19_18 + select_19_19 + select_19_2 + select_19_3
+ + select_19_4 + select_19_5 + select_19_6 + select_19_7 + select_19_8
+ + select_19_9 <= 1
+Serve_once_2: select_2_0 + select_2_1 + select_2_10 + select_2_11
+ + select_2_12 + select_2_13 + select_2_14 + select_2_15 + select_2_16
+ + select_2_17 + select_2_18 + select_2_19 + select_2_2 + select_2_3
+ + select_2_4 + select_2_5 + select_2_6 + select_2_7 + select_2_8 + select_2_9
+ <= 1
+Serve_once_20: select_20_0 + select_20_1 + select_20_10 + select_20_11
+ + select_20_12 + select_20_13 + select_20_14 + select_20_15 + select_20_16
+ + select_20_17 + select_20_18 + select_20_19 + select_20_2 + select_20_3
+ + select_20_4 + select_20_5 + select_20_6 + select_20_7 + select_20_8
+ + select_20_9 <= 1
+Serve_once_3: select_3_0 + select_3_1 + select_3_10 + select_3_11
+ + select_3_12 + select_3_13 + select_3_14 + select_3_15 + select_3_16
+ + select_3_17 + select_3_18 + select_3_19 + select_3_2 + select_3_3
+ + select_3_4 + select_3_5 + select_3_6 + select_3_7 + select_3_8 + select_3_9
+ <= 1
+Serve_once_4: select_4_0 + select_4_1 + select_4_10 + select_4_11
+ + select_4_12 + select_4_13 + select_4_14 + select_4_15 + select_4_16
+ + select_4_17 + select_4_18 + select_4_19 + select_4_2 + select_4_3
+ + select_4_4 + select_4_5 + select_4_6 + select_4_7 + select_4_8 + select_4_9
+ <= 1
+Serve_once_5: select_5_0 + select_5_1 + select_5_10 + select_5_11
+ + select_5_12 + select_5_13 + select_5_14 + select_5_15 + select_5_16
+ + select_5_17 + select_5_18 + select_5_19 + select_5_2 + select_5_3
+ + select_5_4 + select_5_5 + select_5_6 + select_5_7 + select_5_8 + select_5_9
+ <= 1
+Serve_once_6: select_6_0 + select_6_1 + select_6_10 + select_6_11
+ + select_6_12 + select_6_13 + select_6_14 + select_6_15 + select_6_16
+ + select_6_17 + select_6_18 + select_6_19 + select_6_2 + select_6_3
+ + select_6_4 + select_6_5 + select_6_6 + select_6_7 + select_6_8 + select_6_9
+ <= 1
+Serve_once_7: select_7_0 + select_7_1 + select_7_10 + select_7_11
+ + select_7_12 + select_7_13 + select_7_14 + select_7_15 + select_7_16
+ + select_7_17 + select_7_18 + select_7_19 + select_7_2 + select_7_3
+ + select_7_4 + select_7_5 + select_7_6 + select_7_7 + select_7_8 + select_7_9
+ <= 1
+Serve_once_8: select_8_0 + select_8_1 + select_8_10 + select_8_11
+ + select_8_12 + select_8_13 + select_8_14 + select_8_15 + select_8_16
+ + select_8_17 + select_8_18 + select_8_19 + select_8_2 + select_8_3
+ + select_8_4 + select_8_5 + select_8_6 + select_8_7 + select_8_8 + select_8_9
+ <= 1
+Serve_once_9: select_9_0 + select_9_1 + select_9_10 + select_9_11
+ + select_9_12 + select_9_13 + select_9_14 + select_9_15 + select_9_16
+ + select_9_17 + select_9_18 + select_9_19 + select_9_2 + select_9_3
+ + select_9_4 + select_9_5 + select_9_6 + select_9_7 + select_9_8 + select_9_9
+ <= 1
 Shift_Time_Veh_0: 28.312168964 route_0_10_0 + 58.6233150392 route_0_11_0
  + 144.232895205 route_0_12_0 + 290.416168489 route_0_13_0
  + 185.196537218 route_0_14_0 + 338.289811052 route_0_15_0
@@ -9088,7 +9178,7 @@ Shift_Time_Veh_0: 28.312168964 route_0_10_0 + 58.6233150392 route_0_11_0
  + 127.888835283 route_9_3_0 + 67.8940332135 route_9_4_0
  + 65.0962184347 route_9_5_0 + 144.215161919 route_9_6_0
  + 139.439431782 route_9_7_0 + 177.545990881 route_9_8_0 + 25 select_10_0
- + 30 select_11_0 + 60 select_12_0 + 35 select_13_0 + 20 select_14_0
+ + 30 select_11_0 + 30 select_12_0 + 35 select_13_0 + 20 select_14_0
  + 25 select_15_0 + 15 select_16_0 + 20 select_17_0 + 35 select_18_0
  + 30 select_19_0 + 15 select_1_0 + 40 select_20_0 + 35 select_2_0
  + 15 select_3_0 + 15 select_4_0 + 30 select_5_0 + 20 select_6_0
@@ -9303,7 +9393,7 @@ Shift_Time_Veh_1: 28.312168964 route_0_10_1 + 58.6233150392 route_0_11_1
  + 127.888835283 route_9_3_1 + 67.8940332135 route_9_4_1
  + 65.0962184347 route_9_5_1 + 144.215161919 route_9_6_1
  + 139.439431782 route_9_7_1 + 177.545990881 route_9_8_1 + 25 select_10_1
- + 30 select_11_1 + 60 select_12_1 + 35 select_13_1 + 20 select_14_1
+ + 30 select_11_1 + 30 select_12_1 + 35 select_13_1 + 20 select_14_1
  + 25 select_15_1 + 15 select_16_1 + 20 select_17_1 + 35 select_18_1
  + 30 select_19_1 + 15 select_1_1 + 40 select_20_1 + 35 select_2_1
  + 15 select_3_1 + 15 select_4_1 + 30 select_5_1 + 20 select_6_1
@@ -9518,7 +9608,7 @@ Shift_Time_Veh_10: 28.312168964 route_0_10_10 + 58.6233150392 route_0_11_10
  + 127.888835283 route_9_3_10 + 67.8940332135 route_9_4_10
  + 65.0962184347 route_9_5_10 + 144.215161919 route_9_6_10
  + 139.439431782 route_9_7_10 + 177.545990881 route_9_8_10 + 25 select_10_10
- + 30 select_11_10 + 60 select_12_10 + 35 select_13_10 + 20 select_14_10
+ + 30 select_11_10 + 30 select_12_10 + 35 select_13_10 + 20 select_14_10
  + 25 select_15_10 + 15 select_16_10 + 20 select_17_10 + 35 select_18_10
  + 30 select_19_10 + 15 select_1_10 + 40 select_20_10 + 35 select_2_10
  + 15 select_3_10 + 15 select_4_10 + 30 select_5_10 + 20 select_6_10
@@ -9733,7 +9823,7 @@ Shift_Time_Veh_11: 28.312168964 route_0_10_11 + 58.6233150392 route_0_11_11
  + 127.888835283 route_9_3_11 + 67.8940332135 route_9_4_11
  + 65.0962184347 route_9_5_11 + 144.215161919 route_9_6_11
  + 139.439431782 route_9_7_11 + 177.545990881 route_9_8_11 + 25 select_10_11
- + 30 select_11_11 + 60 select_12_11 + 35 select_13_11 + 20 select_14_11
+ + 30 select_11_11 + 30 select_12_11 + 35 select_13_11 + 20 select_14_11
  + 25 select_15_11 + 15 select_16_11 + 20 select_17_11 + 35 select_18_11
  + 30 select_19_11 + 15 select_1_11 + 40 select_20_11 + 35 select_2_11
  + 15 select_3_11 + 15 select_4_11 + 30 select_5_11 + 20 select_6_11
@@ -9948,7 +10038,7 @@ Shift_Time_Veh_12: 28.312168964 route_0_10_12 + 58.6233150392 route_0_11_12
  + 127.888835283 route_9_3_12 + 67.8940332135 route_9_4_12
  + 65.0962184347 route_9_5_12 + 144.215161919 route_9_6_12
  + 139.439431782 route_9_7_12 + 177.545990881 route_9_8_12 + 25 select_10_12
- + 30 select_11_12 + 60 select_12_12 + 35 select_13_12 + 20 select_14_12
+ + 30 select_11_12 + 30 select_12_12 + 35 select_13_12 + 20 select_14_12
  + 25 select_15_12 + 15 select_16_12 + 20 select_17_12 + 35 select_18_12
  + 30 select_19_12 + 15 select_1_12 + 40 select_20_12 + 35 select_2_12
  + 15 select_3_12 + 15 select_4_12 + 30 select_5_12 + 20 select_6_12
@@ -10163,7 +10253,7 @@ Shift_Time_Veh_13: 28.312168964 route_0_10_13 + 58.6233150392 route_0_11_13
  + 127.888835283 route_9_3_13 + 67.8940332135 route_9_4_13
  + 65.0962184347 route_9_5_13 + 144.215161919 route_9_6_13
  + 139.439431782 route_9_7_13 + 177.545990881 route_9_8_13 + 25 select_10_13
- + 30 select_11_13 + 60 select_12_13 + 35 select_13_13 + 20 select_14_13
+ + 30 select_11_13 + 30 select_12_13 + 35 select_13_13 + 20 select_14_13
  + 25 select_15_13 + 15 select_16_13 + 20 select_17_13 + 35 select_18_13
  + 30 select_19_13 + 15 select_1_13 + 40 select_20_13 + 35 select_2_13
  + 15 select_3_13 + 15 select_4_13 + 30 select_5_13 + 20 select_6_13
@@ -10378,7 +10468,7 @@ Shift_Time_Veh_14: 28.312168964 route_0_10_14 + 58.6233150392 route_0_11_14
  + 127.888835283 route_9_3_14 + 67.8940332135 route_9_4_14
  + 65.0962184347 route_9_5_14 + 144.215161919 route_9_6_14
  + 139.439431782 route_9_7_14 + 177.545990881 route_9_8_14 + 25 select_10_14
- + 30 select_11_14 + 60 select_12_14 + 35 select_13_14 + 20 select_14_14
+ + 30 select_11_14 + 30 select_12_14 + 35 select_13_14 + 20 select_14_14
  + 25 select_15_14 + 15 select_16_14 + 20 select_17_14 + 35 select_18_14
  + 30 select_19_14 + 15 select_1_14 + 40 select_20_14 + 35 select_2_14
  + 15 select_3_14 + 15 select_4_14 + 30 select_5_14 + 20 select_6_14
@@ -10593,7 +10683,7 @@ Shift_Time_Veh_15: 28.312168964 route_0_10_15 + 58.6233150392 route_0_11_15
  + 127.888835283 route_9_3_15 + 67.8940332135 route_9_4_15
  + 65.0962184347 route_9_5_15 + 144.215161919 route_9_6_15
  + 139.439431782 route_9_7_15 + 177.545990881 route_9_8_15 + 25 select_10_15
- + 30 select_11_15 + 60 select_12_15 + 35 select_13_15 + 20 select_14_15
+ + 30 select_11_15 + 30 select_12_15 + 35 select_13_15 + 20 select_14_15
  + 25 select_15_15 + 15 select_16_15 + 20 select_17_15 + 35 select_18_15
  + 30 select_19_15 + 15 select_1_15 + 40 select_20_15 + 35 select_2_15
  + 15 select_3_15 + 15 select_4_15 + 30 select_5_15 + 20 select_6_15
@@ -10808,7 +10898,7 @@ Shift_Time_Veh_16: 28.312168964 route_0_10_16 + 58.6233150392 route_0_11_16
  + 127.888835283 route_9_3_16 + 67.8940332135 route_9_4_16
  + 65.0962184347 route_9_5_16 + 144.215161919 route_9_6_16
  + 139.439431782 route_9_7_16 + 177.545990881 route_9_8_16 + 25 select_10_16
- + 30 select_11_16 + 60 select_12_16 + 35 select_13_16 + 20 select_14_16
+ + 30 select_11_16 + 30 select_12_16 + 35 select_13_16 + 20 select_14_16
  + 25 select_15_16 + 15 select_16_16 + 20 select_17_16 + 35 select_18_16
  + 30 select_19_16 + 15 select_1_16 + 40 select_20_16 + 35 select_2_16
  + 15 select_3_16 + 15 select_4_16 + 30 select_5_16 + 20 select_6_16
@@ -11023,7 +11113,7 @@ Shift_Time_Veh_17: 28.312168964 route_0_10_17 + 58.6233150392 route_0_11_17
  + 127.888835283 route_9_3_17 + 67.8940332135 route_9_4_17
  + 65.0962184347 route_9_5_17 + 144.215161919 route_9_6_17
  + 139.439431782 route_9_7_17 + 177.545990881 route_9_8_17 + 25 select_10_17
- + 30 select_11_17 + 60 select_12_17 + 35 select_13_17 + 20 select_14_17
+ + 30 select_11_17 + 30 select_12_17 + 35 select_13_17 + 20 select_14_17
  + 25 select_15_17 + 15 select_16_17 + 20 select_17_17 + 35 select_18_17
  + 30 select_19_17 + 15 select_1_17 + 40 select_20_17 + 35 select_2_17
  + 15 select_3_17 + 15 select_4_17 + 30 select_5_17 + 20 select_6_17
@@ -11238,7 +11328,7 @@ Shift_Time_Veh_18: 28.312168964 route_0_10_18 + 58.6233150392 route_0_11_18
  + 127.888835283 route_9_3_18 + 67.8940332135 route_9_4_18
  + 65.0962184347 route_9_5_18 + 144.215161919 route_9_6_18
  + 139.439431782 route_9_7_18 + 177.545990881 route_9_8_18 + 25 select_10_18
- + 30 select_11_18 + 60 select_12_18 + 35 select_13_18 + 20 select_14_18
+ + 30 select_11_18 + 30 select_12_18 + 35 select_13_18 + 20 select_14_18
  + 25 select_15_18 + 15 select_16_18 + 20 select_17_18 + 35 select_18_18
  + 30 select_19_18 + 15 select_1_18 + 40 select_20_18 + 35 select_2_18
  + 15 select_3_18 + 15 select_4_18 + 30 select_5_18 + 20 select_6_18
@@ -11453,7 +11543,7 @@ Shift_Time_Veh_19: 28.312168964 route_0_10_19 + 58.6233150392 route_0_11_19
  + 127.888835283 route_9_3_19 + 67.8940332135 route_9_4_19
  + 65.0962184347 route_9_5_19 + 144.215161919 route_9_6_19
  + 139.439431782 route_9_7_19 + 177.545990881 route_9_8_19 + 25 select_10_19
- + 30 select_11_19 + 60 select_12_19 + 35 select_13_19 + 20 select_14_19
+ + 30 select_11_19 + 30 select_12_19 + 35 select_13_19 + 20 select_14_19
  + 25 select_15_19 + 15 select_16_19 + 20 select_17_19 + 35 select_18_19
  + 30 select_19_19 + 15 select_1_19 + 40 select_20_19 + 35 select_2_19
  + 15 select_3_19 + 15 select_4_19 + 30 select_5_19 + 20 select_6_19
@@ -11668,7 +11758,7 @@ Shift_Time_Veh_2: 28.312168964 route_0_10_2 + 58.6233150392 route_0_11_2
  + 127.888835283 route_9_3_2 + 67.8940332135 route_9_4_2
  + 65.0962184347 route_9_5_2 + 144.215161919 route_9_6_2
  + 139.439431782 route_9_7_2 + 177.545990881 route_9_8_2 + 25 select_10_2
- + 30 select_11_2 + 60 select_12_2 + 35 select_13_2 + 20 select_14_2
+ + 30 select_11_2 + 30 select_12_2 + 35 select_13_2 + 20 select_14_2
  + 25 select_15_2 + 15 select_16_2 + 20 select_17_2 + 35 select_18_2
  + 30 select_19_2 + 15 select_1_2 + 40 select_20_2 + 35 select_2_2
  + 15 select_3_2 + 15 select_4_2 + 30 select_5_2 + 20 select_6_2
@@ -11883,7 +11973,7 @@ Shift_Time_Veh_3: 28.312168964 route_0_10_3 + 58.6233150392 route_0_11_3
  + 127.888835283 route_9_3_3 + 67.8940332135 route_9_4_3
  + 65.0962184347 route_9_5_3 + 144.215161919 route_9_6_3
  + 139.439431782 route_9_7_3 + 177.545990881 route_9_8_3 + 25 select_10_3
- + 30 select_11_3 + 60 select_12_3 + 35 select_13_3 + 20 select_14_3
+ + 30 select_11_3 + 30 select_12_3 + 35 select_13_3 + 20 select_14_3
  + 25 select_15_3 + 15 select_16_3 + 20 select_17_3 + 35 select_18_3
  + 30 select_19_3 + 15 select_1_3 + 40 select_20_3 + 35 select_2_3
  + 15 select_3_3 + 15 select_4_3 + 30 select_5_3 + 20 select_6_3
@@ -12098,7 +12188,7 @@ Shift_Time_Veh_4: 28.312168964 route_0_10_4 + 58.6233150392 route_0_11_4
  + 127.888835283 route_9_3_4 + 67.8940332135 route_9_4_4
  + 65.0962184347 route_9_5_4 + 144.215161919 route_9_6_4
  + 139.439431782 route_9_7_4 + 177.545990881 route_9_8_4 + 25 select_10_4
- + 30 select_11_4 + 60 select_12_4 + 35 select_13_4 + 20 select_14_4
+ + 30 select_11_4 + 30 select_12_4 + 35 select_13_4 + 20 select_14_4
  + 25 select_15_4 + 15 select_16_4 + 20 select_17_4 + 35 select_18_4
  + 30 select_19_4 + 15 select_1_4 + 40 select_20_4 + 35 select_2_4
  + 15 select_3_4 + 15 select_4_4 + 30 select_5_4 + 20 select_6_4
@@ -12313,7 +12403,7 @@ Shift_Time_Veh_5: 28.312168964 route_0_10_5 + 58.6233150392 route_0_11_5
  + 127.888835283 route_9_3_5 + 67.8940332135 route_9_4_5
  + 65.0962184347 route_9_5_5 + 144.215161919 route_9_6_5
  + 139.439431782 route_9_7_5 + 177.545990881 route_9_8_5 + 25 select_10_5
- + 30 select_11_5 + 60 select_12_5 + 35 select_13_5 + 20 select_14_5
+ + 30 select_11_5 + 30 select_12_5 + 35 select_13_5 + 20 select_14_5
  + 25 select_15_5 + 15 select_16_5 + 20 select_17_5 + 35 select_18_5
  + 30 select_19_5 + 15 select_1_5 + 40 select_20_5 + 35 select_2_5
  + 15 select_3_5 + 15 select_4_5 + 30 select_5_5 + 20 select_6_5
@@ -12528,7 +12618,7 @@ Shift_Time_Veh_6: 28.312168964 route_0_10_6 + 58.6233150392 route_0_11_6
  + 127.888835283 route_9_3_6 + 67.8940332135 route_9_4_6
  + 65.0962184347 route_9_5_6 + 144.215161919 route_9_6_6
  + 139.439431782 route_9_7_6 + 177.545990881 route_9_8_6 + 25 select_10_6
- + 30 select_11_6 + 60 select_12_6 + 35 select_13_6 + 20 select_14_6
+ + 30 select_11_6 + 30 select_12_6 + 35 select_13_6 + 20 select_14_6
  + 25 select_15_6 + 15 select_16_6 + 20 select_17_6 + 35 select_18_6
  + 30 select_19_6 + 15 select_1_6 + 40 select_20_6 + 35 select_2_6
  + 15 select_3_6 + 15 select_4_6 + 30 select_5_6 + 20 select_6_6
@@ -12743,7 +12833,7 @@ Shift_Time_Veh_7: 28.312168964 route_0_10_7 + 58.6233150392 route_0_11_7
  + 127.888835283 route_9_3_7 + 67.8940332135 route_9_4_7
  + 65.0962184347 route_9_5_7 + 144.215161919 route_9_6_7
  + 139.439431782 route_9_7_7 + 177.545990881 route_9_8_7 + 25 select_10_7
- + 30 select_11_7 + 60 select_12_7 + 35 select_13_7 + 20 select_14_7
+ + 30 select_11_7 + 30 select_12_7 + 35 select_13_7 + 20 select_14_7
  + 25 select_15_7 + 15 select_16_7 + 20 select_17_7 + 35 select_18_7
  + 30 select_19_7 + 15 select_1_7 + 40 select_20_7 + 35 select_2_7
  + 15 select_3_7 + 15 select_4_7 + 30 select_5_7 + 20 select_6_7
@@ -12958,7 +13048,7 @@ Shift_Time_Veh_8: 28.312168964 route_0_10_8 + 58.6233150392 route_0_11_8
  + 127.888835283 route_9_3_8 + 67.8940332135 route_9_4_8
  + 65.0962184347 route_9_5_8 + 144.215161919 route_9_6_8
  + 139.439431782 route_9_7_8 + 177.545990881 route_9_8_8 + 25 select_10_8
- + 30 select_11_8 + 60 select_12_8 + 35 select_13_8 + 20 select_14_8
+ + 30 select_11_8 + 30 select_12_8 + 35 select_13_8 + 20 select_14_8
  + 25 select_15_8 + 15 select_16_8 + 20 select_17_8 + 35 select_18_8
  + 30 select_19_8 + 15 select_1_8 + 40 select_20_8 + 35 select_2_8
  + 15 select_3_8 + 15 select_4_8 + 30 select_5_8 + 20 select_6_8
@@ -13173,11 +13263,811 @@ Shift_Time_Veh_9: 28.312168964 route_0_10_9 + 58.6233150392 route_0_11_9
  + 127.888835283 route_9_3_9 + 67.8940332135 route_9_4_9
  + 65.0962184347 route_9_5_9 + 144.215161919 route_9_6_9
  + 139.439431782 route_9_7_9 + 177.545990881 route_9_8_9 + 25 select_10_9
- + 30 select_11_9 + 60 select_12_9 + 35 select_13_9 + 20 select_14_9
+ + 30 select_11_9 + 30 select_12_9 + 35 select_13_9 + 20 select_14_9
  + 25 select_15_9 + 15 select_16_9 + 20 select_17_9 + 35 select_18_9
  + 30 select_19_9 + 15 select_1_9 + 40 select_20_9 + 35 select_2_9
  + 15 select_3_9 + 15 select_4_9 + 30 select_5_9 + 20 select_6_9
  + 15 select_7_9 + 15 select_8_9 + 45 select_9_9 <= 540
+Time_Link_Order_0_to_10_Vehicle_0: - 1000000 route_0_10_0 - time_0_0
+ + time_10_0 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_1: - 1000000 route_0_10_1 - time_0_1
+ + time_10_1 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_10: - 1000000 route_0_10_10 - time_0_10
+ + time_10_10 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_11: - 1000000 route_0_10_11 - time_0_11
+ + time_10_11 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_12: - 1000000 route_0_10_12 - time_0_12
+ + time_10_12 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_13: - 1000000 route_0_10_13 - time_0_13
+ + time_10_13 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_14: - 1000000 route_0_10_14 - time_0_14
+ + time_10_14 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_15: - 1000000 route_0_10_15 - time_0_15
+ + time_10_15 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_16: - 1000000 route_0_10_16 - time_0_16
+ + time_10_16 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_17: - 1000000 route_0_10_17 - time_0_17
+ + time_10_17 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_18: - 1000000 route_0_10_18 - time_0_18
+ + time_10_18 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_19: - 1000000 route_0_10_19 - time_0_19
+ + time_10_19 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_2: - 1000000 route_0_10_2 - time_0_2
+ + time_10_2 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_3: - 1000000 route_0_10_3 - time_0_3
+ + time_10_3 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_4: - 1000000 route_0_10_4 - time_0_4
+ + time_10_4 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_5: - 1000000 route_0_10_5 - time_0_5
+ + time_10_5 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_6: - 1000000 route_0_10_6 - time_0_6
+ + time_10_6 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_7: - 1000000 route_0_10_7 - time_0_7
+ + time_10_7 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_8: - 1000000 route_0_10_8 - time_0_8
+ + time_10_8 >= -999971.687831
+Time_Link_Order_0_to_10_Vehicle_9: - 1000000 route_0_10_9 - time_0_9
+ + time_10_9 >= -999971.687831
+Time_Link_Order_0_to_11_Vehicle_0: - 1000000 route_0_11_0 - time_0_0
+ + time_11_0 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_1: - 1000000 route_0_11_1 - time_0_1
+ + time_11_1 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_10: - 1000000 route_0_11_10 - time_0_10
+ + time_11_10 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_11: - 1000000 route_0_11_11 - time_0_11
+ + time_11_11 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_12: - 1000000 route_0_11_12 - time_0_12
+ + time_11_12 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_13: - 1000000 route_0_11_13 - time_0_13
+ + time_11_13 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_14: - 1000000 route_0_11_14 - time_0_14
+ + time_11_14 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_15: - 1000000 route_0_11_15 - time_0_15
+ + time_11_15 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_16: - 1000000 route_0_11_16 - time_0_16
+ + time_11_16 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_17: - 1000000 route_0_11_17 - time_0_17
+ + time_11_17 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_18: - 1000000 route_0_11_18 - time_0_18
+ + time_11_18 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_19: - 1000000 route_0_11_19 - time_0_19
+ + time_11_19 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_2: - 1000000 route_0_11_2 - time_0_2
+ + time_11_2 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_3: - 1000000 route_0_11_3 - time_0_3
+ + time_11_3 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_4: - 1000000 route_0_11_4 - time_0_4
+ + time_11_4 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_5: - 1000000 route_0_11_5 - time_0_5
+ + time_11_5 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_6: - 1000000 route_0_11_6 - time_0_6
+ + time_11_6 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_7: - 1000000 route_0_11_7 - time_0_7
+ + time_11_7 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_8: - 1000000 route_0_11_8 - time_0_8
+ + time_11_8 >= -999941.376685
+Time_Link_Order_0_to_11_Vehicle_9: - 1000000 route_0_11_9 - time_0_9
+ + time_11_9 >= -999941.376685
+Time_Link_Order_0_to_12_Vehicle_0: - 1000000 route_0_12_0 - time_0_0
+ + time_12_0 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_1: - 1000000 route_0_12_1 - time_0_1
+ + time_12_1 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_10: - 1000000 route_0_12_10 - time_0_10
+ + time_12_10 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_11: - 1000000 route_0_12_11 - time_0_11
+ + time_12_11 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_12: - 1000000 route_0_12_12 - time_0_12
+ + time_12_12 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_13: - 1000000 route_0_12_13 - time_0_13
+ + time_12_13 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_14: - 1000000 route_0_12_14 - time_0_14
+ + time_12_14 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_15: - 1000000 route_0_12_15 - time_0_15
+ + time_12_15 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_16: - 1000000 route_0_12_16 - time_0_16
+ + time_12_16 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_17: - 1000000 route_0_12_17 - time_0_17
+ + time_12_17 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_18: - 1000000 route_0_12_18 - time_0_18
+ + time_12_18 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_19: - 1000000 route_0_12_19 - time_0_19
+ + time_12_19 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_2: - 1000000 route_0_12_2 - time_0_2
+ + time_12_2 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_3: - 1000000 route_0_12_3 - time_0_3
+ + time_12_3 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_4: - 1000000 route_0_12_4 - time_0_4
+ + time_12_4 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_5: - 1000000 route_0_12_5 - time_0_5
+ + time_12_5 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_6: - 1000000 route_0_12_6 - time_0_6
+ + time_12_6 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_7: - 1000000 route_0_12_7 - time_0_7
+ + time_12_7 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_8: - 1000000 route_0_12_8 - time_0_8
+ + time_12_8 >= -999855.767105
+Time_Link_Order_0_to_12_Vehicle_9: - 1000000 route_0_12_9 - time_0_9
+ + time_12_9 >= -999855.767105
+Time_Link_Order_0_to_13_Vehicle_0: - 1000000 route_0_13_0 - time_0_0
+ + time_13_0 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_1: - 1000000 route_0_13_1 - time_0_1
+ + time_13_1 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_10: - 1000000 route_0_13_10 - time_0_10
+ + time_13_10 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_11: - 1000000 route_0_13_11 - time_0_11
+ + time_13_11 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_12: - 1000000 route_0_13_12 - time_0_12
+ + time_13_12 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_13: - 1000000 route_0_13_13 - time_0_13
+ + time_13_13 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_14: - 1000000 route_0_13_14 - time_0_14
+ + time_13_14 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_15: - 1000000 route_0_13_15 - time_0_15
+ + time_13_15 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_16: - 1000000 route_0_13_16 - time_0_16
+ + time_13_16 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_17: - 1000000 route_0_13_17 - time_0_17
+ + time_13_17 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_18: - 1000000 route_0_13_18 - time_0_18
+ + time_13_18 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_19: - 1000000 route_0_13_19 - time_0_19
+ + time_13_19 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_2: - 1000000 route_0_13_2 - time_0_2
+ + time_13_2 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_3: - 1000000 route_0_13_3 - time_0_3
+ + time_13_3 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_4: - 1000000 route_0_13_4 - time_0_4
+ + time_13_4 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_5: - 1000000 route_0_13_5 - time_0_5
+ + time_13_5 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_6: - 1000000 route_0_13_6 - time_0_6
+ + time_13_6 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_7: - 1000000 route_0_13_7 - time_0_7
+ + time_13_7 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_8: - 1000000 route_0_13_8 - time_0_8
+ + time_13_8 >= -999709.583832
+Time_Link_Order_0_to_13_Vehicle_9: - 1000000 route_0_13_9 - time_0_9
+ + time_13_9 >= -999709.583832
+Time_Link_Order_0_to_14_Vehicle_0: - 1000000 route_0_14_0 - time_0_0
+ + time_14_0 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_1: - 1000000 route_0_14_1 - time_0_1
+ + time_14_1 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_10: - 1000000 route_0_14_10 - time_0_10
+ + time_14_10 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_11: - 1000000 route_0_14_11 - time_0_11
+ + time_14_11 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_12: - 1000000 route_0_14_12 - time_0_12
+ + time_14_12 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_13: - 1000000 route_0_14_13 - time_0_13
+ + time_14_13 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_14: - 1000000 route_0_14_14 - time_0_14
+ + time_14_14 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_15: - 1000000 route_0_14_15 - time_0_15
+ + time_14_15 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_16: - 1000000 route_0_14_16 - time_0_16
+ + time_14_16 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_17: - 1000000 route_0_14_17 - time_0_17
+ + time_14_17 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_18: - 1000000 route_0_14_18 - time_0_18
+ + time_14_18 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_19: - 1000000 route_0_14_19 - time_0_19
+ + time_14_19 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_2: - 1000000 route_0_14_2 - time_0_2
+ + time_14_2 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_3: - 1000000 route_0_14_3 - time_0_3
+ + time_14_3 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_4: - 1000000 route_0_14_4 - time_0_4
+ + time_14_4 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_5: - 1000000 route_0_14_5 - time_0_5
+ + time_14_5 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_6: - 1000000 route_0_14_6 - time_0_6
+ + time_14_6 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_7: - 1000000 route_0_14_7 - time_0_7
+ + time_14_7 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_8: - 1000000 route_0_14_8 - time_0_8
+ + time_14_8 >= -999814.803463
+Time_Link_Order_0_to_14_Vehicle_9: - 1000000 route_0_14_9 - time_0_9
+ + time_14_9 >= -999814.803463
+Time_Link_Order_0_to_15_Vehicle_0: - 1000000 route_0_15_0 - time_0_0
+ + time_15_0 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_1: - 1000000 route_0_15_1 - time_0_1
+ + time_15_1 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_10: - 1000000 route_0_15_10 - time_0_10
+ + time_15_10 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_11: - 1000000 route_0_15_11 - time_0_11
+ + time_15_11 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_12: - 1000000 route_0_15_12 - time_0_12
+ + time_15_12 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_13: - 1000000 route_0_15_13 - time_0_13
+ + time_15_13 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_14: - 1000000 route_0_15_14 - time_0_14
+ + time_15_14 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_15: - 1000000 route_0_15_15 - time_0_15
+ + time_15_15 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_16: - 1000000 route_0_15_16 - time_0_16
+ + time_15_16 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_17: - 1000000 route_0_15_17 - time_0_17
+ + time_15_17 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_18: - 1000000 route_0_15_18 - time_0_18
+ + time_15_18 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_19: - 1000000 route_0_15_19 - time_0_19
+ + time_15_19 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_2: - 1000000 route_0_15_2 - time_0_2
+ + time_15_2 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_3: - 1000000 route_0_15_3 - time_0_3
+ + time_15_3 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_4: - 1000000 route_0_15_4 - time_0_4
+ + time_15_4 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_5: - 1000000 route_0_15_5 - time_0_5
+ + time_15_5 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_6: - 1000000 route_0_15_6 - time_0_6
+ + time_15_6 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_7: - 1000000 route_0_15_7 - time_0_7
+ + time_15_7 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_8: - 1000000 route_0_15_8 - time_0_8
+ + time_15_8 >= -999661.710189
+Time_Link_Order_0_to_15_Vehicle_9: - 1000000 route_0_15_9 - time_0_9
+ + time_15_9 >= -999661.710189
+Time_Link_Order_0_to_16_Vehicle_0: - 1000000 route_0_16_0 - time_0_0
+ + time_16_0 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_1: - 1000000 route_0_16_1 - time_0_1
+ + time_16_1 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_10: - 1000000 route_0_16_10 - time_0_10
+ + time_16_10 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_11: - 1000000 route_0_16_11 - time_0_11
+ + time_16_11 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_12: - 1000000 route_0_16_12 - time_0_12
+ + time_16_12 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_13: - 1000000 route_0_16_13 - time_0_13
+ + time_16_13 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_14: - 1000000 route_0_16_14 - time_0_14
+ + time_16_14 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_15: - 1000000 route_0_16_15 - time_0_15
+ + time_16_15 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_16: - 1000000 route_0_16_16 - time_0_16
+ + time_16_16 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_17: - 1000000 route_0_16_17 - time_0_17
+ + time_16_17 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_18: - 1000000 route_0_16_18 - time_0_18
+ + time_16_18 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_19: - 1000000 route_0_16_19 - time_0_19
+ + time_16_19 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_2: - 1000000 route_0_16_2 - time_0_2
+ + time_16_2 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_3: - 1000000 route_0_16_3 - time_0_3
+ + time_16_3 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_4: - 1000000 route_0_16_4 - time_0_4
+ + time_16_4 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_5: - 1000000 route_0_16_5 - time_0_5
+ + time_16_5 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_6: - 1000000 route_0_16_6 - time_0_6
+ + time_16_6 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_7: - 1000000 route_0_16_7 - time_0_7
+ + time_16_7 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_8: - 1000000 route_0_16_8 - time_0_8
+ + time_16_8 >= -999810.353315
+Time_Link_Order_0_to_16_Vehicle_9: - 1000000 route_0_16_9 - time_0_9
+ + time_16_9 >= -999810.353315
+Time_Link_Order_0_to_17_Vehicle_0: - 1000000 route_0_17_0 - time_0_0
+ + time_17_0 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_1: - 1000000 route_0_17_1 - time_0_1
+ + time_17_1 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_10: - 1000000 route_0_17_10 - time_0_10
+ + time_17_10 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_11: - 1000000 route_0_17_11 - time_0_11
+ + time_17_11 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_12: - 1000000 route_0_17_12 - time_0_12
+ + time_17_12 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_13: - 1000000 route_0_17_13 - time_0_13
+ + time_17_13 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_14: - 1000000 route_0_17_14 - time_0_14
+ + time_17_14 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_15: - 1000000 route_0_17_15 - time_0_15
+ + time_17_15 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_16: - 1000000 route_0_17_16 - time_0_16
+ + time_17_16 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_17: - 1000000 route_0_17_17 - time_0_17
+ + time_17_17 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_18: - 1000000 route_0_17_18 - time_0_18
+ + time_17_18 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_19: - 1000000 route_0_17_19 - time_0_19
+ + time_17_19 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_2: - 1000000 route_0_17_2 - time_0_2
+ + time_17_2 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_3: - 1000000 route_0_17_3 - time_0_3
+ + time_17_3 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_4: - 1000000 route_0_17_4 - time_0_4
+ + time_17_4 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_5: - 1000000 route_0_17_5 - time_0_5
+ + time_17_5 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_6: - 1000000 route_0_17_6 - time_0_6
+ + time_17_6 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_7: - 1000000 route_0_17_7 - time_0_7
+ + time_17_7 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_8: - 1000000 route_0_17_8 - time_0_8
+ + time_17_8 >= -999961.557062
+Time_Link_Order_0_to_17_Vehicle_9: - 1000000 route_0_17_9 - time_0_9
+ + time_17_9 >= -999961.557062
+Time_Link_Order_0_to_18_Vehicle_0: - 1000000 route_0_18_0 - time_0_0
+ + time_18_0 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_1: - 1000000 route_0_18_1 - time_0_1
+ + time_18_1 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_10: - 1000000 route_0_18_10 - time_0_10
+ + time_18_10 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_11: - 1000000 route_0_18_11 - time_0_11
+ + time_18_11 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_12: - 1000000 route_0_18_12 - time_0_12
+ + time_18_12 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_13: - 1000000 route_0_18_13 - time_0_13
+ + time_18_13 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_14: - 1000000 route_0_18_14 - time_0_14
+ + time_18_14 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_15: - 1000000 route_0_18_15 - time_0_15
+ + time_18_15 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_16: - 1000000 route_0_18_16 - time_0_16
+ + time_18_16 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_17: - 1000000 route_0_18_17 - time_0_17
+ + time_18_17 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_18: - 1000000 route_0_18_18 - time_0_18
+ + time_18_18 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_19: - 1000000 route_0_18_19 - time_0_19
+ + time_18_19 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_2: - 1000000 route_0_18_2 - time_0_2
+ + time_18_2 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_3: - 1000000 route_0_18_3 - time_0_3
+ + time_18_3 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_4: - 1000000 route_0_18_4 - time_0_4
+ + time_18_4 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_5: - 1000000 route_0_18_5 - time_0_5
+ + time_18_5 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_6: - 1000000 route_0_18_6 - time_0_6
+ + time_18_6 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_7: - 1000000 route_0_18_7 - time_0_7
+ + time_18_7 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_8: - 1000000 route_0_18_8 - time_0_8
+ + time_18_8 >= -999929.140975
+Time_Link_Order_0_to_18_Vehicle_9: - 1000000 route_0_18_9 - time_0_9
+ + time_18_9 >= -999929.140975
+Time_Link_Order_0_to_19_Vehicle_0: - 1000000 route_0_19_0 - time_0_0
+ + time_19_0 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_1: - 1000000 route_0_19_1 - time_0_1
+ + time_19_1 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_10: - 1000000 route_0_19_10 - time_0_10
+ + time_19_10 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_11: - 1000000 route_0_19_11 - time_0_11
+ + time_19_11 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_12: - 1000000 route_0_19_12 - time_0_12
+ + time_19_12 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_13: - 1000000 route_0_19_13 - time_0_13
+ + time_19_13 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_14: - 1000000 route_0_19_14 - time_0_14
+ + time_19_14 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_15: - 1000000 route_0_19_15 - time_0_15
+ + time_19_15 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_16: - 1000000 route_0_19_16 - time_0_16
+ + time_19_16 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_17: - 1000000 route_0_19_17 - time_0_17
+ + time_19_17 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_18: - 1000000 route_0_19_18 - time_0_18
+ + time_19_18 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_19: - 1000000 route_0_19_19 - time_0_19
+ + time_19_19 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_2: - 1000000 route_0_19_2 - time_0_2
+ + time_19_2 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_3: - 1000000 route_0_19_3 - time_0_3
+ + time_19_3 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_4: - 1000000 route_0_19_4 - time_0_4
+ + time_19_4 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_5: - 1000000 route_0_19_5 - time_0_5
+ + time_19_5 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_6: - 1000000 route_0_19_6 - time_0_6
+ + time_19_6 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_7: - 1000000 route_0_19_7 - time_0_7
+ + time_19_7 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_8: - 1000000 route_0_19_8 - time_0_8
+ + time_19_8 >= -999997.3509
+Time_Link_Order_0_to_19_Vehicle_9: - 1000000 route_0_19_9 - time_0_9
+ + time_19_9 >= -999997.3509
+Time_Link_Order_0_to_1_Vehicle_0: - 1000000 route_0_1_0 - time_0_0 + time_1_0
+ >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_1: - 1000000 route_0_1_1 - time_0_1 + time_1_1
+ >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_10: - 1000000 route_0_1_10 - time_0_10
+ + time_1_10 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_11: - 1000000 route_0_1_11 - time_0_11
+ + time_1_11 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_12: - 1000000 route_0_1_12 - time_0_12
+ + time_1_12 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_13: - 1000000 route_0_1_13 - time_0_13
+ + time_1_13 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_14: - 1000000 route_0_1_14 - time_0_14
+ + time_1_14 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_15: - 1000000 route_0_1_15 - time_0_15
+ + time_1_15 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_16: - 1000000 route_0_1_16 - time_0_16
+ + time_1_16 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_17: - 1000000 route_0_1_17 - time_0_17
+ + time_1_17 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_18: - 1000000 route_0_1_18 - time_0_18
+ + time_1_18 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_19: - 1000000 route_0_1_19 - time_0_19
+ + time_1_19 >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_2: - 1000000 route_0_1_2 - time_0_2 + time_1_2
+ >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_3: - 1000000 route_0_1_3 - time_0_3 + time_1_3
+ >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_4: - 1000000 route_0_1_4 - time_0_4 + time_1_4
+ >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_5: - 1000000 route_0_1_5 - time_0_5 + time_1_5
+ >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_6: - 1000000 route_0_1_6 - time_0_6 + time_1_6
+ >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_7: - 1000000 route_0_1_7 - time_0_7 + time_1_7
+ >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_8: - 1000000 route_0_1_8 - time_0_8 + time_1_8
+ >= -999448.562282
+Time_Link_Order_0_to_1_Vehicle_9: - 1000000 route_0_1_9 - time_0_9 + time_1_9
+ >= -999448.562282
+Time_Link_Order_0_to_20_Vehicle_0: - 1000000 route_0_20_0 - time_0_0
+ + time_20_0 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_1: - 1000000 route_0_20_1 - time_0_1
+ + time_20_1 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_10: - 1000000 route_0_20_10 - time_0_10
+ + time_20_10 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_11: - 1000000 route_0_20_11 - time_0_11
+ + time_20_11 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_12: - 1000000 route_0_20_12 - time_0_12
+ + time_20_12 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_13: - 1000000 route_0_20_13 - time_0_13
+ + time_20_13 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_14: - 1000000 route_0_20_14 - time_0_14
+ + time_20_14 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_15: - 1000000 route_0_20_15 - time_0_15
+ + time_20_15 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_16: - 1000000 route_0_20_16 - time_0_16
+ + time_20_16 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_17: - 1000000 route_0_20_17 - time_0_17
+ + time_20_17 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_18: - 1000000 route_0_20_18 - time_0_18
+ + time_20_18 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_19: - 1000000 route_0_20_19 - time_0_19
+ + time_20_19 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_2: - 1000000 route_0_20_2 - time_0_2
+ + time_20_2 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_3: - 1000000 route_0_20_3 - time_0_3
+ + time_20_3 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_4: - 1000000 route_0_20_4 - time_0_4
+ + time_20_4 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_5: - 1000000 route_0_20_5 - time_0_5
+ + time_20_5 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_6: - 1000000 route_0_20_6 - time_0_6
+ + time_20_6 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_7: - 1000000 route_0_20_7 - time_0_7
+ + time_20_7 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_8: - 1000000 route_0_20_8 - time_0_8
+ + time_20_8 >= -999984.752771
+Time_Link_Order_0_to_20_Vehicle_9: - 1000000 route_0_20_9 - time_0_9
+ + time_20_9 >= -999984.752771
+Time_Link_Order_0_to_2_Vehicle_0: - 1000000 route_0_2_0 - time_0_0 + time_2_0
+ >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_1: - 1000000 route_0_2_1 - time_0_1 + time_2_1
+ >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_10: - 1000000 route_0_2_10 - time_0_10
+ + time_2_10 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_11: - 1000000 route_0_2_11 - time_0_11
+ + time_2_11 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_12: - 1000000 route_0_2_12 - time_0_12
+ + time_2_12 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_13: - 1000000 route_0_2_13 - time_0_13
+ + time_2_13 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_14: - 1000000 route_0_2_14 - time_0_14
+ + time_2_14 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_15: - 1000000 route_0_2_15 - time_0_15
+ + time_2_15 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_16: - 1000000 route_0_2_16 - time_0_16
+ + time_2_16 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_17: - 1000000 route_0_2_17 - time_0_17
+ + time_2_17 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_18: - 1000000 route_0_2_18 - time_0_18
+ + time_2_18 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_19: - 1000000 route_0_2_19 - time_0_19
+ + time_2_19 >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_2: - 1000000 route_0_2_2 - time_0_2 + time_2_2
+ >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_3: - 1000000 route_0_2_3 - time_0_3 + time_2_3
+ >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_4: - 1000000 route_0_2_4 - time_0_4 + time_2_4
+ >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_5: - 1000000 route_0_2_5 - time_0_5 + time_2_5
+ >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_6: - 1000000 route_0_2_6 - time_0_6 + time_2_6
+ >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_7: - 1000000 route_0_2_7 - time_0_7 + time_2_7
+ >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_8: - 1000000 route_0_2_8 - time_0_8 + time_2_8
+ >= -999758.345938
+Time_Link_Order_0_to_2_Vehicle_9: - 1000000 route_0_2_9 - time_0_9 + time_2_9
+ >= -999758.345938
+Time_Link_Order_0_to_3_Vehicle_0: - 1000000 route_0_3_0 - time_0_0 + time_3_0
+ >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_1: - 1000000 route_0_3_1 - time_0_1 + time_3_1
+ >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_10: - 1000000 route_0_3_10 - time_0_10
+ + time_3_10 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_11: - 1000000 route_0_3_11 - time_0_11
+ + time_3_11 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_12: - 1000000 route_0_3_12 - time_0_12
+ + time_3_12 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_13: - 1000000 route_0_3_13 - time_0_13
+ + time_3_13 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_14: - 1000000 route_0_3_14 - time_0_14
+ + time_3_14 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_15: - 1000000 route_0_3_15 - time_0_15
+ + time_3_15 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_16: - 1000000 route_0_3_16 - time_0_16
+ + time_3_16 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_17: - 1000000 route_0_3_17 - time_0_17
+ + time_3_17 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_18: - 1000000 route_0_3_18 - time_0_18
+ + time_3_18 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_19: - 1000000 route_0_3_19 - time_0_19
+ + time_3_19 >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_2: - 1000000 route_0_3_2 - time_0_2 + time_3_2
+ >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_3: - 1000000 route_0_3_3 - time_0_3 + time_3_3
+ >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_4: - 1000000 route_0_3_4 - time_0_4 + time_3_4
+ >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_5: - 1000000 route_0_3_5 - time_0_5 + time_3_5
+ >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_6: - 1000000 route_0_3_6 - time_0_6 + time_3_6
+ >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_7: - 1000000 route_0_3_7 - time_0_7 + time_3_7
+ >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_8: - 1000000 route_0_3_8 - time_0_8 + time_3_8
+ >= -999851.490081
+Time_Link_Order_0_to_3_Vehicle_9: - 1000000 route_0_3_9 - time_0_9 + time_3_9
+ >= -999851.490081
+Time_Link_Order_0_to_4_Vehicle_0: - 1000000 route_0_4_0 - time_0_0 + time_4_0
+ >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_1: - 1000000 route_0_4_1 - time_0_1 + time_4_1
+ >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_10: - 1000000 route_0_4_10 - time_0_10
+ + time_4_10 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_11: - 1000000 route_0_4_11 - time_0_11
+ + time_4_11 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_12: - 1000000 route_0_4_12 - time_0_12
+ + time_4_12 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_13: - 1000000 route_0_4_13 - time_0_13
+ + time_4_13 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_14: - 1000000 route_0_4_14 - time_0_14
+ + time_4_14 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_15: - 1000000 route_0_4_15 - time_0_15
+ + time_4_15 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_16: - 1000000 route_0_4_16 - time_0_16
+ + time_4_16 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_17: - 1000000 route_0_4_17 - time_0_17
+ + time_4_17 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_18: - 1000000 route_0_4_18 - time_0_18
+ + time_4_18 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_19: - 1000000 route_0_4_19 - time_0_19
+ + time_4_19 >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_2: - 1000000 route_0_4_2 - time_0_2 + time_4_2
+ >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_3: - 1000000 route_0_4_3 - time_0_3 + time_4_3
+ >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_4: - 1000000 route_0_4_4 - time_0_4 + time_4_4
+ >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_5: - 1000000 route_0_4_5 - time_0_5 + time_4_5
+ >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_6: - 1000000 route_0_4_6 - time_0_6 + time_4_6
+ >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_7: - 1000000 route_0_4_7 - time_0_7 + time_4_7
+ >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_8: - 1000000 route_0_4_8 - time_0_8 + time_4_8
+ >= -999978.778687
+Time_Link_Order_0_to_4_Vehicle_9: - 1000000 route_0_4_9 - time_0_9 + time_4_9
+ >= -999978.778687
+Time_Link_Order_0_to_5_Vehicle_0: - 1000000 route_0_5_0 - time_0_0 + time_5_0
+ >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_1: - 1000000 route_0_5_1 - time_0_1 + time_5_1
+ >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_10: - 1000000 route_0_5_10 - time_0_10
+ + time_5_10 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_11: - 1000000 route_0_5_11 - time_0_11
+ + time_5_11 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_12: - 1000000 route_0_5_12 - time_0_12
+ + time_5_12 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_13: - 1000000 route_0_5_13 - time_0_13
+ + time_5_13 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_14: - 1000000 route_0_5_14 - time_0_14
+ + time_5_14 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_15: - 1000000 route_0_5_15 - time_0_15
+ + time_5_15 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_16: - 1000000 route_0_5_16 - time_0_16
+ + time_5_16 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_17: - 1000000 route_0_5_17 - time_0_17
+ + time_5_17 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_18: - 1000000 route_0_5_18 - time_0_18
+ + time_5_18 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_19: - 1000000 route_0_5_19 - time_0_19
+ + time_5_19 >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_2: - 1000000 route_0_5_2 - time_0_2 + time_5_2
+ >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_3: - 1000000 route_0_5_3 - time_0_3 + time_5_3
+ >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_4: - 1000000 route_0_5_4 - time_0_4 + time_5_4
+ >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_5: - 1000000 route_0_5_5 - time_0_5 + time_5_5
+ >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_6: - 1000000 route_0_5_6 - time_0_6 + time_5_6
+ >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_7: - 1000000 route_0_5_7 - time_0_7 + time_5_7
+ >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_8: - 1000000 route_0_5_8 - time_0_8 + time_5_8
+ >= -999917.163317
+Time_Link_Order_0_to_5_Vehicle_9: - 1000000 route_0_5_9 - time_0_9 + time_5_9
+ >= -999917.163317
+Time_Link_Order_0_to_6_Vehicle_0: - 1000000 route_0_6_0 - time_0_0 + time_6_0
+ >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_1: - 1000000 route_0_6_1 - time_0_1 + time_6_1
+ >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_10: - 1000000 route_0_6_10 - time_0_10
+ + time_6_10 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_11: - 1000000 route_0_6_11 - time_0_11
+ + time_6_11 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_12: - 1000000 route_0_6_12 - time_0_12
+ + time_6_12 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_13: - 1000000 route_0_6_13 - time_0_13
+ + time_6_13 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_14: - 1000000 route_0_6_14 - time_0_14
+ + time_6_14 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_15: - 1000000 route_0_6_15 - time_0_15
+ + time_6_15 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_16: - 1000000 route_0_6_16 - time_0_16
+ + time_6_16 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_17: - 1000000 route_0_6_17 - time_0_17
+ + time_6_17 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_18: - 1000000 route_0_6_18 - time_0_18
+ + time_6_18 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_19: - 1000000 route_0_6_19 - time_0_19
+ + time_6_19 >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_2: - 1000000 route_0_6_2 - time_0_2 + time_6_2
+ >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_3: - 1000000 route_0_6_3 - time_0_3 + time_6_3
+ >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_4: - 1000000 route_0_6_4 - time_0_4 + time_6_4
+ >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_5: - 1000000 route_0_6_5 - time_0_5 + time_6_5
+ >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_6: - 1000000 route_0_6_6 - time_0_6 + time_6_6
+ >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_7: - 1000000 route_0_6_7 - time_0_7 + time_6_7
+ >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_8: - 1000000 route_0_6_8 - time_0_8 + time_6_8
+ >= -999769.389073
+Time_Link_Order_0_to_6_Vehicle_9: - 1000000 route_0_6_9 - time_0_9 + time_6_9
+ >= -999769.389073
+Time_Link_Order_0_to_7_Vehicle_0: - 1000000 route_0_7_0 - time_0_0 + time_7_0
+ >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_1: - 1000000 route_0_7_1 - time_0_1 + time_7_1
+ >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_10: - 1000000 route_0_7_10 - time_0_10
+ + time_7_10 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_11: - 1000000 route_0_7_11 - time_0_11
+ + time_7_11 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_12: - 1000000 route_0_7_12 - time_0_12
+ + time_7_12 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_13: - 1000000 route_0_7_13 - time_0_13
+ + time_7_13 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_14: - 1000000 route_0_7_14 - time_0_14
+ + time_7_14 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_15: - 1000000 route_0_7_15 - time_0_15
+ + time_7_15 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_16: - 1000000 route_0_7_16 - time_0_16
+ + time_7_16 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_17: - 1000000 route_0_7_17 - time_0_17
+ + time_7_17 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_18: - 1000000 route_0_7_18 - time_0_18
+ + time_7_18 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_19: - 1000000 route_0_7_19 - time_0_19
+ + time_7_19 >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_2: - 1000000 route_0_7_2 - time_0_2 + time_7_2
+ >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_3: - 1000000 route_0_7_3 - time_0_3 + time_7_3
+ >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_4: - 1000000 route_0_7_4 - time_0_4 + time_7_4
+ >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_5: - 1000000 route_0_7_5 - time_0_5 + time_7_5
+ >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_6: - 1000000 route_0_7_6 - time_0_6 + time_7_6
+ >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_7: - 1000000 route_0_7_7 - time_0_7 + time_7_7
+ >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_8: - 1000000 route_0_7_8 - time_0_8 + time_7_8
+ >= -999757.427094
+Time_Link_Order_0_to_7_Vehicle_9: - 1000000 route_0_7_9 - time_0_9 + time_7_9
+ >= -999757.427094
+Time_Link_Order_0_to_8_Vehicle_0: - 1000000 route_0_8_0 - time_0_0 + time_8_0
+ >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_1: - 1000000 route_0_8_1 - time_0_1 + time_8_1
+ >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_10: - 1000000 route_0_8_10 - time_0_10
+ + time_8_10 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_11: - 1000000 route_0_8_11 - time_0_11
+ + time_8_11 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_12: - 1000000 route_0_8_12 - time_0_12
+ + time_8_12 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_13: - 1000000 route_0_8_13 - time_0_13
+ + time_8_13 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_14: - 1000000 route_0_8_14 - time_0_14
+ + time_8_14 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_15: - 1000000 route_0_8_15 - time_0_15
+ + time_8_15 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_16: - 1000000 route_0_8_16 - time_0_16
+ + time_8_16 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_17: - 1000000 route_0_8_17 - time_0_17
+ + time_8_17 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_18: - 1000000 route_0_8_18 - time_0_18
+ + time_8_18 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_19: - 1000000 route_0_8_19 - time_0_19
+ + time_8_19 >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_2: - 1000000 route_0_8_2 - time_0_2 + time_8_2
+ >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_3: - 1000000 route_0_8_3 - time_0_3 + time_8_3
+ >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_4: - 1000000 route_0_8_4 - time_0_4 + time_8_4
+ >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_5: - 1000000 route_0_8_5 - time_0_5 + time_8_5
+ >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_6: - 1000000 route_0_8_6 - time_0_6 + time_8_6
+ >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_7: - 1000000 route_0_8_7 - time_0_7 + time_8_7
+ >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_8: - 1000000 route_0_8_8 - time_0_8 + time_8_8
+ >= -999751.905563
+Time_Link_Order_0_to_8_Vehicle_9: - 1000000 route_0_8_9 - time_0_9 + time_8_9
+ >= -999751.905563
+Time_Link_Order_0_to_9_Vehicle_0: - 1000000 route_0_9_0 - time_0_0 + time_9_0
+ >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_1: - 1000000 route_0_9_1 - time_0_1 + time_9_1
+ >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_10: - 1000000 route_0_9_10 - time_0_10
+ + time_9_10 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_11: - 1000000 route_0_9_11 - time_0_11
+ + time_9_11 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_12: - 1000000 route_0_9_12 - time_0_12
+ + time_9_12 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_13: - 1000000 route_0_9_13 - time_0_13
+ + time_9_13 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_14: - 1000000 route_0_9_14 - time_0_14
+ + time_9_14 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_15: - 1000000 route_0_9_15 - time_0_15
+ + time_9_15 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_16: - 1000000 route_0_9_16 - time_0_16
+ + time_9_16 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_17: - 1000000 route_0_9_17 - time_0_17
+ + time_9_17 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_18: - 1000000 route_0_9_18 - time_0_18
+ + time_9_18 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_19: - 1000000 route_0_9_19 - time_0_19
+ + time_9_19 >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_2: - 1000000 route_0_9_2 - time_0_2 + time_9_2
+ >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_3: - 1000000 route_0_9_3 - time_0_3 + time_9_3
+ >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_4: - 1000000 route_0_9_4 - time_0_4 + time_9_4
+ >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_5: - 1000000 route_0_9_5 - time_0_5 + time_9_5
+ >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_6: - 1000000 route_0_9_6 - time_0_6 + time_9_6
+ >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_7: - 1000000 route_0_9_7 - time_0_7 + time_9_7
+ >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_8: - 1000000 route_0_9_8 - time_0_8 + time_9_8
+ >= -999842.278478
+Time_Link_Order_0_to_9_Vehicle_9: - 1000000 route_0_9_9 - time_0_9 + time_9_9
+ >= -999842.278478
 Time_Link_Order_10_to_11_Vehicle_0: - 1000000 route_10_11_0 - time_10_0
  + time_11_0 >= -999927.559589
 Time_Link_Order_10_to_11_Vehicle_1: - 1000000 route_10_11_1 - time_10_1
@@ -14699,765 +15589,765 @@ Time_Link_Order_11_to_9_Vehicle_8: - 1000000 route_11_9_8 - time_11_8
 Time_Link_Order_11_to_9_Vehicle_9: - 1000000 route_11_9_9 - time_11_9
  + time_9_9 >= -999788.401285
 Time_Link_Order_12_to_10_Vehicle_0: - 1000000 route_12_10_0 + time_10_0
- - time_12_0 >= -999765.82922
+ - time_12_0 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_1: - 1000000 route_12_10_1 + time_10_1
- - time_12_1 >= -999765.82922
+ - time_12_1 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_10: - 1000000 route_12_10_10 + time_10_10
- - time_12_10 >= -999765.82922
+ - time_12_10 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_11: - 1000000 route_12_10_11 + time_10_11
- - time_12_11 >= -999765.82922
+ - time_12_11 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_12: - 1000000 route_12_10_12 + time_10_12
- - time_12_12 >= -999765.82922
+ - time_12_12 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_13: - 1000000 route_12_10_13 + time_10_13
- - time_12_13 >= -999765.82922
+ - time_12_13 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_14: - 1000000 route_12_10_14 + time_10_14
- - time_12_14 >= -999765.82922
+ - time_12_14 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_15: - 1000000 route_12_10_15 + time_10_15
- - time_12_15 >= -999765.82922
+ - time_12_15 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_16: - 1000000 route_12_10_16 + time_10_16
- - time_12_16 >= -999765.82922
+ - time_12_16 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_17: - 1000000 route_12_10_17 + time_10_17
- - time_12_17 >= -999765.82922
+ - time_12_17 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_18: - 1000000 route_12_10_18 + time_10_18
- - time_12_18 >= -999765.82922
+ - time_12_18 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_19: - 1000000 route_12_10_19 + time_10_19
- - time_12_19 >= -999765.82922
+ - time_12_19 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_2: - 1000000 route_12_10_2 + time_10_2
- - time_12_2 >= -999765.82922
+ - time_12_2 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_3: - 1000000 route_12_10_3 + time_10_3
- - time_12_3 >= -999765.82922
+ - time_12_3 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_4: - 1000000 route_12_10_4 + time_10_4
- - time_12_4 >= -999765.82922
+ - time_12_4 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_5: - 1000000 route_12_10_5 + time_10_5
- - time_12_5 >= -999765.82922
+ - time_12_5 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_6: - 1000000 route_12_10_6 + time_10_6
- - time_12_6 >= -999765.82922
+ - time_12_6 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_7: - 1000000 route_12_10_7 + time_10_7
- - time_12_7 >= -999765.82922
+ - time_12_7 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_8: - 1000000 route_12_10_8 + time_10_8
- - time_12_8 >= -999765.82922
+ - time_12_8 >= -999795.82922
 Time_Link_Order_12_to_10_Vehicle_9: - 1000000 route_12_10_9 + time_10_9
- - time_12_9 >= -999765.82922
+ - time_12_9 >= -999795.82922
 Time_Link_Order_12_to_11_Vehicle_0: - 1000000 route_12_11_0 + time_11_0
- - time_12_0 >= -999891.597941
+ - time_12_0 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_1: - 1000000 route_12_11_1 + time_11_1
- - time_12_1 >= -999891.597941
+ - time_12_1 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_10: - 1000000 route_12_11_10 + time_11_10
- - time_12_10 >= -999891.597941
+ - time_12_10 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_11: - 1000000 route_12_11_11 + time_11_11
- - time_12_11 >= -999891.597941
+ - time_12_11 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_12: - 1000000 route_12_11_12 + time_11_12
- - time_12_12 >= -999891.597941
+ - time_12_12 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_13: - 1000000 route_12_11_13 + time_11_13
- - time_12_13 >= -999891.597941
+ - time_12_13 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_14: - 1000000 route_12_11_14 + time_11_14
- - time_12_14 >= -999891.597941
+ - time_12_14 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_15: - 1000000 route_12_11_15 + time_11_15
- - time_12_15 >= -999891.597941
+ - time_12_15 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_16: - 1000000 route_12_11_16 + time_11_16
- - time_12_16 >= -999891.597941
+ - time_12_16 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_17: - 1000000 route_12_11_17 + time_11_17
- - time_12_17 >= -999891.597941
+ - time_12_17 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_18: - 1000000 route_12_11_18 + time_11_18
- - time_12_18 >= -999891.597941
+ - time_12_18 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_19: - 1000000 route_12_11_19 + time_11_19
- - time_12_19 >= -999891.597941
+ - time_12_19 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_2: - 1000000 route_12_11_2 + time_11_2
- - time_12_2 >= -999891.597941
+ - time_12_2 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_3: - 1000000 route_12_11_3 + time_11_3
- - time_12_3 >= -999891.597941
+ - time_12_3 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_4: - 1000000 route_12_11_4 + time_11_4
- - time_12_4 >= -999891.597941
+ - time_12_4 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_5: - 1000000 route_12_11_5 + time_11_5
- - time_12_5 >= -999891.597941
+ - time_12_5 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_6: - 1000000 route_12_11_6 + time_11_6
- - time_12_6 >= -999891.597941
+ - time_12_6 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_7: - 1000000 route_12_11_7 + time_11_7
- - time_12_7 >= -999891.597941
+ - time_12_7 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_8: - 1000000 route_12_11_8 + time_11_8
- - time_12_8 >= -999891.597941
+ - time_12_8 >= -999921.597941
 Time_Link_Order_12_to_11_Vehicle_9: - 1000000 route_12_11_9 + time_11_9
- - time_12_9 >= -999891.597941
+ - time_12_9 >= -999921.597941
 Time_Link_Order_12_to_13_Vehicle_0: - 1000000 route_12_13_0 - time_12_0
- + time_13_0 >= -999481.34978
+ + time_13_0 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_1: - 1000000 route_12_13_1 - time_12_1
- + time_13_1 >= -999481.34978
+ + time_13_1 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_10: - 1000000 route_12_13_10 - time_12_10
- + time_13_10 >= -999481.34978
+ + time_13_10 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_11: - 1000000 route_12_13_11 - time_12_11
- + time_13_11 >= -999481.34978
+ + time_13_11 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_12: - 1000000 route_12_13_12 - time_12_12
- + time_13_12 >= -999481.34978
+ + time_13_12 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_13: - 1000000 route_12_13_13 - time_12_13
- + time_13_13 >= -999481.34978
+ + time_13_13 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_14: - 1000000 route_12_13_14 - time_12_14
- + time_13_14 >= -999481.34978
+ + time_13_14 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_15: - 1000000 route_12_13_15 - time_12_15
- + time_13_15 >= -999481.34978
+ + time_13_15 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_16: - 1000000 route_12_13_16 - time_12_16
- + time_13_16 >= -999481.34978
+ + time_13_16 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_17: - 1000000 route_12_13_17 - time_12_17
- + time_13_17 >= -999481.34978
+ + time_13_17 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_18: - 1000000 route_12_13_18 - time_12_18
- + time_13_18 >= -999481.34978
+ + time_13_18 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_19: - 1000000 route_12_13_19 - time_12_19
- + time_13_19 >= -999481.34978
+ + time_13_19 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_2: - 1000000 route_12_13_2 - time_12_2
- + time_13_2 >= -999481.34978
+ + time_13_2 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_3: - 1000000 route_12_13_3 - time_12_3
- + time_13_3 >= -999481.34978
+ + time_13_3 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_4: - 1000000 route_12_13_4 - time_12_4
- + time_13_4 >= -999481.34978
+ + time_13_4 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_5: - 1000000 route_12_13_5 - time_12_5
- + time_13_5 >= -999481.34978
+ + time_13_5 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_6: - 1000000 route_12_13_6 - time_12_6
- + time_13_6 >= -999481.34978
+ + time_13_6 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_7: - 1000000 route_12_13_7 - time_12_7
- + time_13_7 >= -999481.34978
+ + time_13_7 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_8: - 1000000 route_12_13_8 - time_12_8
- + time_13_8 >= -999481.34978
+ + time_13_8 >= -999511.34978
 Time_Link_Order_12_to_13_Vehicle_9: - 1000000 route_12_13_9 - time_12_9
- + time_13_9 >= -999481.34978
+ + time_13_9 >= -999511.34978
 Time_Link_Order_12_to_14_Vehicle_0: - 1000000 route_12_14_0 - time_12_0
- + time_14_0 >= -999730.163856
+ + time_14_0 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_1: - 1000000 route_12_14_1 - time_12_1
- + time_14_1 >= -999730.163856
+ + time_14_1 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_10: - 1000000 route_12_14_10 - time_12_10
- + time_14_10 >= -999730.163856
+ + time_14_10 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_11: - 1000000 route_12_14_11 - time_12_11
- + time_14_11 >= -999730.163856
+ + time_14_11 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_12: - 1000000 route_12_14_12 - time_12_12
- + time_14_12 >= -999730.163856
+ + time_14_12 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_13: - 1000000 route_12_14_13 - time_12_13
- + time_14_13 >= -999730.163856
+ + time_14_13 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_14: - 1000000 route_12_14_14 - time_12_14
- + time_14_14 >= -999730.163856
+ + time_14_14 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_15: - 1000000 route_12_14_15 - time_12_15
- + time_14_15 >= -999730.163856
+ + time_14_15 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_16: - 1000000 route_12_14_16 - time_12_16
- + time_14_16 >= -999730.163856
+ + time_14_16 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_17: - 1000000 route_12_14_17 - time_12_17
- + time_14_17 >= -999730.163856
+ + time_14_17 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_18: - 1000000 route_12_14_18 - time_12_18
- + time_14_18 >= -999730.163856
+ + time_14_18 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_19: - 1000000 route_12_14_19 - time_12_19
- + time_14_19 >= -999730.163856
+ + time_14_19 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_2: - 1000000 route_12_14_2 - time_12_2
- + time_14_2 >= -999730.163856
+ + time_14_2 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_3: - 1000000 route_12_14_3 - time_12_3
- + time_14_3 >= -999730.163856
+ + time_14_3 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_4: - 1000000 route_12_14_4 - time_12_4
- + time_14_4 >= -999730.163856
+ + time_14_4 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_5: - 1000000 route_12_14_5 - time_12_5
- + time_14_5 >= -999730.163856
+ + time_14_5 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_6: - 1000000 route_12_14_6 - time_12_6
- + time_14_6 >= -999730.163856
+ + time_14_6 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_7: - 1000000 route_12_14_7 - time_12_7
- + time_14_7 >= -999730.163856
+ + time_14_7 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_8: - 1000000 route_12_14_8 - time_12_8
- + time_14_8 >= -999730.163856
+ + time_14_8 >= -999760.163856
 Time_Link_Order_12_to_14_Vehicle_9: - 1000000 route_12_14_9 - time_12_9
- + time_14_9 >= -999730.163856
+ + time_14_9 >= -999760.163856
 Time_Link_Order_12_to_15_Vehicle_0: - 1000000 route_12_15_0 - time_12_0
- + time_15_0 >= -999883.190384
+ + time_15_0 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_1: - 1000000 route_12_15_1 - time_12_1
- + time_15_1 >= -999883.190384
+ + time_15_1 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_10: - 1000000 route_12_15_10 - time_12_10
- + time_15_10 >= -999883.190384
+ + time_15_10 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_11: - 1000000 route_12_15_11 - time_12_11
- + time_15_11 >= -999883.190384
+ + time_15_11 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_12: - 1000000 route_12_15_12 - time_12_12
- + time_15_12 >= -999883.190384
+ + time_15_12 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_13: - 1000000 route_12_15_13 - time_12_13
- + time_15_13 >= -999883.190384
+ + time_15_13 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_14: - 1000000 route_12_15_14 - time_12_14
- + time_15_14 >= -999883.190384
+ + time_15_14 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_15: - 1000000 route_12_15_15 - time_12_15
- + time_15_15 >= -999883.190384
+ + time_15_15 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_16: - 1000000 route_12_15_16 - time_12_16
- + time_15_16 >= -999883.190384
+ + time_15_16 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_17: - 1000000 route_12_15_17 - time_12_17
- + time_15_17 >= -999883.190384
+ + time_15_17 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_18: - 1000000 route_12_15_18 - time_12_18
- + time_15_18 >= -999883.190384
+ + time_15_18 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_19: - 1000000 route_12_15_19 - time_12_19
- + time_15_19 >= -999883.190384
+ + time_15_19 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_2: - 1000000 route_12_15_2 - time_12_2
- + time_15_2 >= -999883.190384
+ + time_15_2 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_3: - 1000000 route_12_15_3 - time_12_3
- + time_15_3 >= -999883.190384
+ + time_15_3 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_4: - 1000000 route_12_15_4 - time_12_4
- + time_15_4 >= -999883.190384
+ + time_15_4 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_5: - 1000000 route_12_15_5 - time_12_5
- + time_15_5 >= -999883.190384
+ + time_15_5 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_6: - 1000000 route_12_15_6 - time_12_6
- + time_15_6 >= -999883.190384
+ + time_15_6 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_7: - 1000000 route_12_15_7 - time_12_7
- + time_15_7 >= -999883.190384
+ + time_15_7 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_8: - 1000000 route_12_15_8 - time_12_8
- + time_15_8 >= -999883.190384
+ + time_15_8 >= -999913.190384
 Time_Link_Order_12_to_15_Vehicle_9: - 1000000 route_12_15_9 - time_12_9
- + time_15_9 >= -999883.190384
+ + time_15_9 >= -999913.190384
 Time_Link_Order_12_to_16_Vehicle_0: - 1000000 route_12_16_0 - time_12_0
- + time_16_0 >= -999861.384024
+ + time_16_0 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_1: - 1000000 route_12_16_1 - time_12_1
- + time_16_1 >= -999861.384024
+ + time_16_1 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_10: - 1000000 route_12_16_10 - time_12_10
- + time_16_10 >= -999861.384024
+ + time_16_10 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_11: - 1000000 route_12_16_11 - time_12_11
- + time_16_11 >= -999861.384024
+ + time_16_11 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_12: - 1000000 route_12_16_12 - time_12_12
- + time_16_12 >= -999861.384024
+ + time_16_12 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_13: - 1000000 route_12_16_13 - time_12_13
- + time_16_13 >= -999861.384024
+ + time_16_13 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_14: - 1000000 route_12_16_14 - time_12_14
- + time_16_14 >= -999861.384024
+ + time_16_14 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_15: - 1000000 route_12_16_15 - time_12_15
- + time_16_15 >= -999861.384024
+ + time_16_15 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_16: - 1000000 route_12_16_16 - time_12_16
- + time_16_16 >= -999861.384024
+ + time_16_16 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_17: - 1000000 route_12_16_17 - time_12_17
- + time_16_17 >= -999861.384024
+ + time_16_17 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_18: - 1000000 route_12_16_18 - time_12_18
- + time_16_18 >= -999861.384024
+ + time_16_18 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_19: - 1000000 route_12_16_19 - time_12_19
- + time_16_19 >= -999861.384024
+ + time_16_19 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_2: - 1000000 route_12_16_2 - time_12_2
- + time_16_2 >= -999861.384024
+ + time_16_2 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_3: - 1000000 route_12_16_3 - time_12_3
- + time_16_3 >= -999861.384024
+ + time_16_3 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_4: - 1000000 route_12_16_4 - time_12_4
- + time_16_4 >= -999861.384024
+ + time_16_4 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_5: - 1000000 route_12_16_5 - time_12_5
- + time_16_5 >= -999861.384024
+ + time_16_5 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_6: - 1000000 route_12_16_6 - time_12_6
- + time_16_6 >= -999861.384024
+ + time_16_6 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_7: - 1000000 route_12_16_7 - time_12_7
- + time_16_7 >= -999861.384024
+ + time_16_7 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_8: - 1000000 route_12_16_8 - time_12_8
- + time_16_8 >= -999861.384024
+ + time_16_8 >= -999891.384024
 Time_Link_Order_12_to_16_Vehicle_9: - 1000000 route_12_16_9 - time_12_9
- + time_16_9 >= -999861.384024
+ + time_16_9 >= -999891.384024
 Time_Link_Order_12_to_17_Vehicle_0: - 1000000 route_12_17_0 - time_12_0
- + time_17_0 >= -999852.808849
+ + time_17_0 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_1: - 1000000 route_12_17_1 - time_12_1
- + time_17_1 >= -999852.808849
+ + time_17_1 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_10: - 1000000 route_12_17_10 - time_12_10
- + time_17_10 >= -999852.808849
+ + time_17_10 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_11: - 1000000 route_12_17_11 - time_12_11
- + time_17_11 >= -999852.808849
+ + time_17_11 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_12: - 1000000 route_12_17_12 - time_12_12
- + time_17_12 >= -999852.808849
+ + time_17_12 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_13: - 1000000 route_12_17_13 - time_12_13
- + time_17_13 >= -999852.808849
+ + time_17_13 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_14: - 1000000 route_12_17_14 - time_12_14
- + time_17_14 >= -999852.808849
+ + time_17_14 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_15: - 1000000 route_12_17_15 - time_12_15
- + time_17_15 >= -999852.808849
+ + time_17_15 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_16: - 1000000 route_12_17_16 - time_12_16
- + time_17_16 >= -999852.808849
+ + time_17_16 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_17: - 1000000 route_12_17_17 - time_12_17
- + time_17_17 >= -999852.808849
+ + time_17_17 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_18: - 1000000 route_12_17_18 - time_12_18
- + time_17_18 >= -999852.808849
+ + time_17_18 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_19: - 1000000 route_12_17_19 - time_12_19
- + time_17_19 >= -999852.808849
+ + time_17_19 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_2: - 1000000 route_12_17_2 - time_12_2
- + time_17_2 >= -999852.808849
+ + time_17_2 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_3: - 1000000 route_12_17_3 - time_12_3
- + time_17_3 >= -999852.808849
+ + time_17_3 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_4: - 1000000 route_12_17_4 - time_12_4
- + time_17_4 >= -999852.808849
+ + time_17_4 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_5: - 1000000 route_12_17_5 - time_12_5
- + time_17_5 >= -999852.808849
+ + time_17_5 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_6: - 1000000 route_12_17_6 - time_12_6
- + time_17_6 >= -999852.808849
+ + time_17_6 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_7: - 1000000 route_12_17_7 - time_12_7
- + time_17_7 >= -999852.808849
+ + time_17_7 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_8: - 1000000 route_12_17_8 - time_12_8
- + time_17_8 >= -999852.808849
+ + time_17_8 >= -999882.808849
 Time_Link_Order_12_to_17_Vehicle_9: - 1000000 route_12_17_9 - time_12_9
- + time_17_9 >= -999852.808849
+ + time_17_9 >= -999882.808849
 Time_Link_Order_12_to_18_Vehicle_0: - 1000000 route_12_18_0 - time_12_0
- + time_18_0 >= -999914.837065
+ + time_18_0 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_1: - 1000000 route_12_18_1 - time_12_1
- + time_18_1 >= -999914.837065
+ + time_18_1 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_10: - 1000000 route_12_18_10 - time_12_10
- + time_18_10 >= -999914.837065
+ + time_18_10 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_11: - 1000000 route_12_18_11 - time_12_11
- + time_18_11 >= -999914.837065
+ + time_18_11 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_12: - 1000000 route_12_18_12 - time_12_12
- + time_18_12 >= -999914.837065
+ + time_18_12 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_13: - 1000000 route_12_18_13 - time_12_13
- + time_18_13 >= -999914.837065
+ + time_18_13 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_14: - 1000000 route_12_18_14 - time_12_14
- + time_18_14 >= -999914.837065
+ + time_18_14 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_15: - 1000000 route_12_18_15 - time_12_15
- + time_18_15 >= -999914.837065
+ + time_18_15 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_16: - 1000000 route_12_18_16 - time_12_16
- + time_18_16 >= -999914.837065
+ + time_18_16 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_17: - 1000000 route_12_18_17 - time_12_17
- + time_18_17 >= -999914.837065
+ + time_18_17 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_18: - 1000000 route_12_18_18 - time_12_18
- + time_18_18 >= -999914.837065
+ + time_18_18 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_19: - 1000000 route_12_18_19 - time_12_19
- + time_18_19 >= -999914.837065
+ + time_18_19 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_2: - 1000000 route_12_18_2 - time_12_2
- + time_18_2 >= -999914.837065
+ + time_18_2 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_3: - 1000000 route_12_18_3 - time_12_3
- + time_18_3 >= -999914.837065
+ + time_18_3 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_4: - 1000000 route_12_18_4 - time_12_4
- + time_18_4 >= -999914.837065
+ + time_18_4 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_5: - 1000000 route_12_18_5 - time_12_5
- + time_18_5 >= -999914.837065
+ + time_18_5 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_6: - 1000000 route_12_18_6 - time_12_6
- + time_18_6 >= -999914.837065
+ + time_18_6 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_7: - 1000000 route_12_18_7 - time_12_7
- + time_18_7 >= -999914.837065
+ + time_18_7 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_8: - 1000000 route_12_18_8 - time_12_8
- + time_18_8 >= -999914.837065
+ + time_18_8 >= -999944.837065
 Time_Link_Order_12_to_18_Vehicle_9: - 1000000 route_12_18_9 - time_12_9
- + time_18_9 >= -999914.837065
+ + time_18_9 >= -999944.837065
 Time_Link_Order_12_to_19_Vehicle_0: - 1000000 route_12_19_0 - time_12_0
- + time_19_0 >= -999852.016011
+ + time_19_0 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_1: - 1000000 route_12_19_1 - time_12_1
- + time_19_1 >= -999852.016011
+ + time_19_1 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_10: - 1000000 route_12_19_10 - time_12_10
- + time_19_10 >= -999852.016011
+ + time_19_10 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_11: - 1000000 route_12_19_11 - time_12_11
- + time_19_11 >= -999852.016011
+ + time_19_11 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_12: - 1000000 route_12_19_12 - time_12_12
- + time_19_12 >= -999852.016011
+ + time_19_12 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_13: - 1000000 route_12_19_13 - time_12_13
- + time_19_13 >= -999852.016011
+ + time_19_13 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_14: - 1000000 route_12_19_14 - time_12_14
- + time_19_14 >= -999852.016011
+ + time_19_14 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_15: - 1000000 route_12_19_15 - time_12_15
- + time_19_15 >= -999852.016011
+ + time_19_15 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_16: - 1000000 route_12_19_16 - time_12_16
- + time_19_16 >= -999852.016011
+ + time_19_16 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_17: - 1000000 route_12_19_17 - time_12_17
- + time_19_17 >= -999852.016011
+ + time_19_17 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_18: - 1000000 route_12_19_18 - time_12_18
- + time_19_18 >= -999852.016011
+ + time_19_18 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_19: - 1000000 route_12_19_19 - time_12_19
- + time_19_19 >= -999852.016011
+ + time_19_19 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_2: - 1000000 route_12_19_2 - time_12_2
- + time_19_2 >= -999852.016011
+ + time_19_2 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_3: - 1000000 route_12_19_3 - time_12_3
- + time_19_3 >= -999852.016011
+ + time_19_3 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_4: - 1000000 route_12_19_4 - time_12_4
- + time_19_4 >= -999852.016011
+ + time_19_4 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_5: - 1000000 route_12_19_5 - time_12_5
- + time_19_5 >= -999852.016011
+ + time_19_5 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_6: - 1000000 route_12_19_6 - time_12_6
- + time_19_6 >= -999852.016011
+ + time_19_6 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_7: - 1000000 route_12_19_7 - time_12_7
- + time_19_7 >= -999852.016011
+ + time_19_7 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_8: - 1000000 route_12_19_8 - time_12_8
- + time_19_8 >= -999852.016011
+ + time_19_8 >= -999882.016011
 Time_Link_Order_12_to_19_Vehicle_9: - 1000000 route_12_19_9 - time_12_9
- + time_19_9 >= -999852.016011
+ + time_19_9 >= -999882.016011
 Time_Link_Order_12_to_1_Vehicle_0: - 1000000 route_12_1_0 - time_12_0
- + time_1_0 >= -999112.0038
+ + time_1_0 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_1: - 1000000 route_12_1_1 - time_12_1
- + time_1_1 >= -999112.0038
+ + time_1_1 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_10: - 1000000 route_12_1_10 - time_12_10
- + time_1_10 >= -999112.0038
+ + time_1_10 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_11: - 1000000 route_12_1_11 - time_12_11
- + time_1_11 >= -999112.0038
+ + time_1_11 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_12: - 1000000 route_12_1_12 - time_12_12
- + time_1_12 >= -999112.0038
+ + time_1_12 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_13: - 1000000 route_12_1_13 - time_12_13
- + time_1_13 >= -999112.0038
+ + time_1_13 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_14: - 1000000 route_12_1_14 - time_12_14
- + time_1_14 >= -999112.0038
+ + time_1_14 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_15: - 1000000 route_12_1_15 - time_12_15
- + time_1_15 >= -999112.0038
+ + time_1_15 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_16: - 1000000 route_12_1_16 - time_12_16
- + time_1_16 >= -999112.0038
+ + time_1_16 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_17: - 1000000 route_12_1_17 - time_12_17
- + time_1_17 >= -999112.0038
+ + time_1_17 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_18: - 1000000 route_12_1_18 - time_12_18
- + time_1_18 >= -999112.0038
+ + time_1_18 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_19: - 1000000 route_12_1_19 - time_12_19
- + time_1_19 >= -999112.0038
+ + time_1_19 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_2: - 1000000 route_12_1_2 - time_12_2
- + time_1_2 >= -999112.0038
+ + time_1_2 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_3: - 1000000 route_12_1_3 - time_12_3
- + time_1_3 >= -999112.0038
+ + time_1_3 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_4: - 1000000 route_12_1_4 - time_12_4
- + time_1_4 >= -999112.0038
+ + time_1_4 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_5: - 1000000 route_12_1_5 - time_12_5
- + time_1_5 >= -999112.0038
+ + time_1_5 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_6: - 1000000 route_12_1_6 - time_12_6
- + time_1_6 >= -999112.0038
+ + time_1_6 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_7: - 1000000 route_12_1_7 - time_12_7
- + time_1_7 >= -999112.0038
+ + time_1_7 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_8: - 1000000 route_12_1_8 - time_12_8
- + time_1_8 >= -999112.0038
+ + time_1_8 >= -999142.0038
 Time_Link_Order_12_to_1_Vehicle_9: - 1000000 route_12_1_9 - time_12_9
- + time_1_9 >= -999112.0038
+ + time_1_9 >= -999142.0038
 Time_Link_Order_12_to_20_Vehicle_0: - 1000000 route_12_20_0 - time_12_0
- + time_20_0 >= -999855.951395
+ + time_20_0 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_1: - 1000000 route_12_20_1 - time_12_1
- + time_20_1 >= -999855.951395
+ + time_20_1 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_10: - 1000000 route_12_20_10 - time_12_10
- + time_20_10 >= -999855.951395
+ + time_20_10 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_11: - 1000000 route_12_20_11 - time_12_11
- + time_20_11 >= -999855.951395
+ + time_20_11 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_12: - 1000000 route_12_20_12 - time_12_12
- + time_20_12 >= -999855.951395
+ + time_20_12 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_13: - 1000000 route_12_20_13 - time_12_13
- + time_20_13 >= -999855.951395
+ + time_20_13 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_14: - 1000000 route_12_20_14 - time_12_14
- + time_20_14 >= -999855.951395
+ + time_20_14 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_15: - 1000000 route_12_20_15 - time_12_15
- + time_20_15 >= -999855.951395
+ + time_20_15 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_16: - 1000000 route_12_20_16 - time_12_16
- + time_20_16 >= -999855.951395
+ + time_20_16 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_17: - 1000000 route_12_20_17 - time_12_17
- + time_20_17 >= -999855.951395
+ + time_20_17 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_18: - 1000000 route_12_20_18 - time_12_18
- + time_20_18 >= -999855.951395
+ + time_20_18 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_19: - 1000000 route_12_20_19 - time_12_19
- + time_20_19 >= -999855.951395
+ + time_20_19 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_2: - 1000000 route_12_20_2 - time_12_2
- + time_20_2 >= -999855.951395
+ + time_20_2 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_3: - 1000000 route_12_20_3 - time_12_3
- + time_20_3 >= -999855.951395
+ + time_20_3 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_4: - 1000000 route_12_20_4 - time_12_4
- + time_20_4 >= -999855.951395
+ + time_20_4 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_5: - 1000000 route_12_20_5 - time_12_5
- + time_20_5 >= -999855.951395
+ + time_20_5 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_6: - 1000000 route_12_20_6 - time_12_6
- + time_20_6 >= -999855.951395
+ + time_20_6 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_7: - 1000000 route_12_20_7 - time_12_7
- + time_20_7 >= -999855.951395
+ + time_20_7 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_8: - 1000000 route_12_20_8 - time_12_8
- + time_20_8 >= -999855.951395
+ + time_20_8 >= -999885.951395
 Time_Link_Order_12_to_20_Vehicle_9: - 1000000 route_12_20_9 - time_12_9
- + time_20_9 >= -999855.951395
+ + time_20_9 >= -999885.951395
 Time_Link_Order_12_to_2_Vehicle_0: - 1000000 route_12_2_0 - time_12_0
- + time_2_0 >= -999896.910487
+ + time_2_0 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_1: - 1000000 route_12_2_1 - time_12_1
- + time_2_1 >= -999896.910487
+ + time_2_1 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_10: - 1000000 route_12_2_10 - time_12_10
- + time_2_10 >= -999896.910487
+ + time_2_10 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_11: - 1000000 route_12_2_11 - time_12_11
- + time_2_11 >= -999896.910487
+ + time_2_11 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_12: - 1000000 route_12_2_12 - time_12_12
- + time_2_12 >= -999896.910487
+ + time_2_12 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_13: - 1000000 route_12_2_13 - time_12_13
- + time_2_13 >= -999896.910487
+ + time_2_13 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_14: - 1000000 route_12_2_14 - time_12_14
- + time_2_14 >= -999896.910487
+ + time_2_14 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_15: - 1000000 route_12_2_15 - time_12_15
- + time_2_15 >= -999896.910487
+ + time_2_15 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_16: - 1000000 route_12_2_16 - time_12_16
- + time_2_16 >= -999896.910487
+ + time_2_16 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_17: - 1000000 route_12_2_17 - time_12_17
- + time_2_17 >= -999896.910487
+ + time_2_17 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_18: - 1000000 route_12_2_18 - time_12_18
- + time_2_18 >= -999896.910487
+ + time_2_18 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_19: - 1000000 route_12_2_19 - time_12_19
- + time_2_19 >= -999896.910487
+ + time_2_19 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_2: - 1000000 route_12_2_2 - time_12_2
- + time_2_2 >= -999896.910487
+ + time_2_2 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_3: - 1000000 route_12_2_3 - time_12_3
- + time_2_3 >= -999896.910487
+ + time_2_3 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_4: - 1000000 route_12_2_4 - time_12_4
- + time_2_4 >= -999896.910487
+ + time_2_4 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_5: - 1000000 route_12_2_5 - time_12_5
- + time_2_5 >= -999896.910487
+ + time_2_5 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_6: - 1000000 route_12_2_6 - time_12_6
- + time_2_6 >= -999896.910487
+ + time_2_6 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_7: - 1000000 route_12_2_7 - time_12_7
- + time_2_7 >= -999896.910487
+ + time_2_7 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_8: - 1000000 route_12_2_8 - time_12_8
- + time_2_8 >= -999896.910487
+ + time_2_8 >= -999926.910487
 Time_Link_Order_12_to_2_Vehicle_9: - 1000000 route_12_2_9 - time_12_9
- + time_2_9 >= -999896.910487
+ + time_2_9 >= -999926.910487
 Time_Link_Order_12_to_3_Vehicle_0: - 1000000 route_12_3_0 - time_12_0
- + time_3_0 >= -999863.974719
+ + time_3_0 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_1: - 1000000 route_12_3_1 - time_12_1
- + time_3_1 >= -999863.974719
+ + time_3_1 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_10: - 1000000 route_12_3_10 - time_12_10
- + time_3_10 >= -999863.974719
+ + time_3_10 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_11: - 1000000 route_12_3_11 - time_12_11
- + time_3_11 >= -999863.974719
+ + time_3_11 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_12: - 1000000 route_12_3_12 - time_12_12
- + time_3_12 >= -999863.974719
+ + time_3_12 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_13: - 1000000 route_12_3_13 - time_12_13
- + time_3_13 >= -999863.974719
+ + time_3_13 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_14: - 1000000 route_12_3_14 - time_12_14
- + time_3_14 >= -999863.974719
+ + time_3_14 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_15: - 1000000 route_12_3_15 - time_12_15
- + time_3_15 >= -999863.974719
+ + time_3_15 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_16: - 1000000 route_12_3_16 - time_12_16
- + time_3_16 >= -999863.974719
+ + time_3_16 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_17: - 1000000 route_12_3_17 - time_12_17
- + time_3_17 >= -999863.974719
+ + time_3_17 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_18: - 1000000 route_12_3_18 - time_12_18
- + time_3_18 >= -999863.974719
+ + time_3_18 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_19: - 1000000 route_12_3_19 - time_12_19
- + time_3_19 >= -999863.974719
+ + time_3_19 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_2: - 1000000 route_12_3_2 - time_12_2
- + time_3_2 >= -999863.974719
+ + time_3_2 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_3: - 1000000 route_12_3_3 - time_12_3
- + time_3_3 >= -999863.974719
+ + time_3_3 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_4: - 1000000 route_12_3_4 - time_12_4
- + time_3_4 >= -999863.974719
+ + time_3_4 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_5: - 1000000 route_12_3_5 - time_12_5
- + time_3_5 >= -999863.974719
+ + time_3_5 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_6: - 1000000 route_12_3_6 - time_12_6
- + time_3_6 >= -999863.974719
+ + time_3_6 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_7: - 1000000 route_12_3_7 - time_12_7
- + time_3_7 >= -999863.974719
+ + time_3_7 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_8: - 1000000 route_12_3_8 - time_12_8
- + time_3_8 >= -999863.974719
+ + time_3_8 >= -999893.974719
 Time_Link_Order_12_to_3_Vehicle_9: - 1000000 route_12_3_9 - time_12_9
- + time_3_9 >= -999863.974719
+ + time_3_9 >= -999893.974719
 Time_Link_Order_12_to_4_Vehicle_0: - 1000000 route_12_4_0 - time_12_0
- + time_4_0 >= -999845.235808
+ + time_4_0 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_1: - 1000000 route_12_4_1 - time_12_1
- + time_4_1 >= -999845.235808
+ + time_4_1 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_10: - 1000000 route_12_4_10 - time_12_10
- + time_4_10 >= -999845.235808
+ + time_4_10 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_11: - 1000000 route_12_4_11 - time_12_11
- + time_4_11 >= -999845.235808
+ + time_4_11 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_12: - 1000000 route_12_4_12 - time_12_12
- + time_4_12 >= -999845.235808
+ + time_4_12 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_13: - 1000000 route_12_4_13 - time_12_13
- + time_4_13 >= -999845.235808
+ + time_4_13 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_14: - 1000000 route_12_4_14 - time_12_14
- + time_4_14 >= -999845.235808
+ + time_4_14 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_15: - 1000000 route_12_4_15 - time_12_15
- + time_4_15 >= -999845.235808
+ + time_4_15 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_16: - 1000000 route_12_4_16 - time_12_16
- + time_4_16 >= -999845.235808
+ + time_4_16 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_17: - 1000000 route_12_4_17 - time_12_17
- + time_4_17 >= -999845.235808
+ + time_4_17 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_18: - 1000000 route_12_4_18 - time_12_18
- + time_4_18 >= -999845.235808
+ + time_4_18 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_19: - 1000000 route_12_4_19 - time_12_19
- + time_4_19 >= -999845.235808
+ + time_4_19 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_2: - 1000000 route_12_4_2 - time_12_2
- + time_4_2 >= -999845.235808
+ + time_4_2 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_3: - 1000000 route_12_4_3 - time_12_3
- + time_4_3 >= -999845.235808
+ + time_4_3 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_4: - 1000000 route_12_4_4 - time_12_4
- + time_4_4 >= -999845.235808
+ + time_4_4 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_5: - 1000000 route_12_4_5 - time_12_5
- + time_4_5 >= -999845.235808
+ + time_4_5 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_6: - 1000000 route_12_4_6 - time_12_6
- + time_4_6 >= -999845.235808
+ + time_4_6 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_7: - 1000000 route_12_4_7 - time_12_7
- + time_4_7 >= -999845.235808
+ + time_4_7 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_8: - 1000000 route_12_4_8 - time_12_8
- + time_4_8 >= -999845.235808
+ + time_4_8 >= -999875.235808
 Time_Link_Order_12_to_4_Vehicle_9: - 1000000 route_12_4_9 - time_12_9
- + time_4_9 >= -999845.235808
+ + time_4_9 >= -999875.235808
 Time_Link_Order_12_to_5_Vehicle_0: - 1000000 route_12_5_0 - time_12_0
- + time_5_0 >= -999872.100509
+ + time_5_0 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_1: - 1000000 route_12_5_1 - time_12_1
- + time_5_1 >= -999872.100509
+ + time_5_1 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_10: - 1000000 route_12_5_10 - time_12_10
- + time_5_10 >= -999872.100509
+ + time_5_10 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_11: - 1000000 route_12_5_11 - time_12_11
- + time_5_11 >= -999872.100509
+ + time_5_11 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_12: - 1000000 route_12_5_12 - time_12_12
- + time_5_12 >= -999872.100509
+ + time_5_12 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_13: - 1000000 route_12_5_13 - time_12_13
- + time_5_13 >= -999872.100509
+ + time_5_13 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_14: - 1000000 route_12_5_14 - time_12_14
- + time_5_14 >= -999872.100509
+ + time_5_14 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_15: - 1000000 route_12_5_15 - time_12_15
- + time_5_15 >= -999872.100509
+ + time_5_15 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_16: - 1000000 route_12_5_16 - time_12_16
- + time_5_16 >= -999872.100509
+ + time_5_16 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_17: - 1000000 route_12_5_17 - time_12_17
- + time_5_17 >= -999872.100509
+ + time_5_17 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_18: - 1000000 route_12_5_18 - time_12_18
- + time_5_18 >= -999872.100509
+ + time_5_18 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_19: - 1000000 route_12_5_19 - time_12_19
- + time_5_19 >= -999872.100509
+ + time_5_19 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_2: - 1000000 route_12_5_2 - time_12_2
- + time_5_2 >= -999872.100509
+ + time_5_2 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_3: - 1000000 route_12_5_3 - time_12_3
- + time_5_3 >= -999872.100509
+ + time_5_3 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_4: - 1000000 route_12_5_4 - time_12_4
- + time_5_4 >= -999872.100509
+ + time_5_4 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_5: - 1000000 route_12_5_5 - time_12_5
- + time_5_5 >= -999872.100509
+ + time_5_5 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_6: - 1000000 route_12_5_6 - time_12_6
- + time_5_6 >= -999872.100509
+ + time_5_6 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_7: - 1000000 route_12_5_7 - time_12_7
- + time_5_7 >= -999872.100509
+ + time_5_7 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_8: - 1000000 route_12_5_8 - time_12_8
- + time_5_8 >= -999872.100509
+ + time_5_8 >= -999902.100509
 Time_Link_Order_12_to_5_Vehicle_9: - 1000000 route_12_5_9 - time_12_9
- + time_5_9 >= -999872.100509
+ + time_5_9 >= -999902.100509
 Time_Link_Order_12_to_6_Vehicle_0: - 1000000 route_12_6_0 - time_12_0
- + time_6_0 >= -999716.723806
+ + time_6_0 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_1: - 1000000 route_12_6_1 - time_12_1
- + time_6_1 >= -999716.723806
+ + time_6_1 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_10: - 1000000 route_12_6_10 - time_12_10
- + time_6_10 >= -999716.723806
+ + time_6_10 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_11: - 1000000 route_12_6_11 - time_12_11
- + time_6_11 >= -999716.723806
+ + time_6_11 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_12: - 1000000 route_12_6_12 - time_12_12
- + time_6_12 >= -999716.723806
+ + time_6_12 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_13: - 1000000 route_12_6_13 - time_12_13
- + time_6_13 >= -999716.723806
+ + time_6_13 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_14: - 1000000 route_12_6_14 - time_12_14
- + time_6_14 >= -999716.723806
+ + time_6_14 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_15: - 1000000 route_12_6_15 - time_12_15
- + time_6_15 >= -999716.723806
+ + time_6_15 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_16: - 1000000 route_12_6_16 - time_12_16
- + time_6_16 >= -999716.723806
+ + time_6_16 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_17: - 1000000 route_12_6_17 - time_12_17
- + time_6_17 >= -999716.723806
+ + time_6_17 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_18: - 1000000 route_12_6_18 - time_12_18
- + time_6_18 >= -999716.723806
+ + time_6_18 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_19: - 1000000 route_12_6_19 - time_12_19
- + time_6_19 >= -999716.723806
+ + time_6_19 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_2: - 1000000 route_12_6_2 - time_12_2
- + time_6_2 >= -999716.723806
+ + time_6_2 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_3: - 1000000 route_12_6_3 - time_12_3
- + time_6_3 >= -999716.723806
+ + time_6_3 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_4: - 1000000 route_12_6_4 - time_12_4
- + time_6_4 >= -999716.723806
+ + time_6_4 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_5: - 1000000 route_12_6_5 - time_12_5
- + time_6_5 >= -999716.723806
+ + time_6_5 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_6: - 1000000 route_12_6_6 - time_12_6
- + time_6_6 >= -999716.723806
+ + time_6_6 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_7: - 1000000 route_12_6_7 - time_12_7
- + time_6_7 >= -999716.723806
+ + time_6_7 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_8: - 1000000 route_12_6_8 - time_12_8
- + time_6_8 >= -999716.723806
+ + time_6_8 >= -999746.723806
 Time_Link_Order_12_to_6_Vehicle_9: - 1000000 route_12_6_9 - time_12_9
- + time_6_9 >= -999716.723806
+ + time_6_9 >= -999746.723806
 Time_Link_Order_12_to_7_Vehicle_0: - 1000000 route_12_7_0 - time_12_0
- + time_7_0 >= -999672.186168
+ + time_7_0 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_1: - 1000000 route_12_7_1 - time_12_1
- + time_7_1 >= -999672.186168
+ + time_7_1 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_10: - 1000000 route_12_7_10 - time_12_10
- + time_7_10 >= -999672.186168
+ + time_7_10 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_11: - 1000000 route_12_7_11 - time_12_11
- + time_7_11 >= -999672.186168
+ + time_7_11 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_12: - 1000000 route_12_7_12 - time_12_12
- + time_7_12 >= -999672.186168
+ + time_7_12 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_13: - 1000000 route_12_7_13 - time_12_13
- + time_7_13 >= -999672.186168
+ + time_7_13 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_14: - 1000000 route_12_7_14 - time_12_14
- + time_7_14 >= -999672.186168
+ + time_7_14 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_15: - 1000000 route_12_7_15 - time_12_15
- + time_7_15 >= -999672.186168
+ + time_7_15 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_16: - 1000000 route_12_7_16 - time_12_16
- + time_7_16 >= -999672.186168
+ + time_7_16 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_17: - 1000000 route_12_7_17 - time_12_17
- + time_7_17 >= -999672.186168
+ + time_7_17 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_18: - 1000000 route_12_7_18 - time_12_18
- + time_7_18 >= -999672.186168
+ + time_7_18 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_19: - 1000000 route_12_7_19 - time_12_19
- + time_7_19 >= -999672.186168
+ + time_7_19 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_2: - 1000000 route_12_7_2 - time_12_2
- + time_7_2 >= -999672.186168
+ + time_7_2 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_3: - 1000000 route_12_7_3 - time_12_3
- + time_7_3 >= -999672.186168
+ + time_7_3 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_4: - 1000000 route_12_7_4 - time_12_4
- + time_7_4 >= -999672.186168
+ + time_7_4 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_5: - 1000000 route_12_7_5 - time_12_5
- + time_7_5 >= -999672.186168
+ + time_7_5 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_6: - 1000000 route_12_7_6 - time_12_6
- + time_7_6 >= -999672.186168
+ + time_7_6 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_7: - 1000000 route_12_7_7 - time_12_7
- + time_7_7 >= -999672.186168
+ + time_7_7 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_8: - 1000000 route_12_7_8 - time_12_8
- + time_7_8 >= -999672.186168
+ + time_7_8 >= -999702.186168
 Time_Link_Order_12_to_7_Vehicle_9: - 1000000 route_12_7_9 - time_12_9
- + time_7_9 >= -999672.186168
+ + time_7_9 >= -999702.186168
 Time_Link_Order_12_to_8_Vehicle_0: - 1000000 route_12_8_0 - time_12_0
- + time_8_0 >= -999737.800722
+ + time_8_0 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_1: - 1000000 route_12_8_1 - time_12_1
- + time_8_1 >= -999737.800722
+ + time_8_1 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_10: - 1000000 route_12_8_10 - time_12_10
- + time_8_10 >= -999737.800722
+ + time_8_10 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_11: - 1000000 route_12_8_11 - time_12_11
- + time_8_11 >= -999737.800722
+ + time_8_11 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_12: - 1000000 route_12_8_12 - time_12_12
- + time_8_12 >= -999737.800722
+ + time_8_12 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_13: - 1000000 route_12_8_13 - time_12_13
- + time_8_13 >= -999737.800722
+ + time_8_13 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_14: - 1000000 route_12_8_14 - time_12_14
- + time_8_14 >= -999737.800722
+ + time_8_14 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_15: - 1000000 route_12_8_15 - time_12_15
- + time_8_15 >= -999737.800722
+ + time_8_15 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_16: - 1000000 route_12_8_16 - time_12_16
- + time_8_16 >= -999737.800722
+ + time_8_16 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_17: - 1000000 route_12_8_17 - time_12_17
- + time_8_17 >= -999737.800722
+ + time_8_17 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_18: - 1000000 route_12_8_18 - time_12_18
- + time_8_18 >= -999737.800722
+ + time_8_18 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_19: - 1000000 route_12_8_19 - time_12_19
- + time_8_19 >= -999737.800722
+ + time_8_19 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_2: - 1000000 route_12_8_2 - time_12_2
- + time_8_2 >= -999737.800722
+ + time_8_2 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_3: - 1000000 route_12_8_3 - time_12_3
- + time_8_3 >= -999737.800722
+ + time_8_3 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_4: - 1000000 route_12_8_4 - time_12_4
- + time_8_4 >= -999737.800722
+ + time_8_4 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_5: - 1000000 route_12_8_5 - time_12_5
- + time_8_5 >= -999737.800722
+ + time_8_5 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_6: - 1000000 route_12_8_6 - time_12_6
- + time_8_6 >= -999737.800722
+ + time_8_6 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_7: - 1000000 route_12_8_7 - time_12_7
- + time_8_7 >= -999737.800722
+ + time_8_7 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_8: - 1000000 route_12_8_8 - time_12_8
- + time_8_8 >= -999737.800722
+ + time_8_8 >= -999767.800722
 Time_Link_Order_12_to_8_Vehicle_9: - 1000000 route_12_8_9 - time_12_9
- + time_8_9 >= -999737.800722
+ + time_8_9 >= -999767.800722
 Time_Link_Order_12_to_9_Vehicle_0: - 1000000 route_12_9_0 - time_12_0
- + time_9_0 >= -999590.399618
+ + time_9_0 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_1: - 1000000 route_12_9_1 - time_12_1
- + time_9_1 >= -999590.399618
+ + time_9_1 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_10: - 1000000 route_12_9_10 - time_12_10
- + time_9_10 >= -999590.399618
+ + time_9_10 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_11: - 1000000 route_12_9_11 - time_12_11
- + time_9_11 >= -999590.399618
+ + time_9_11 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_12: - 1000000 route_12_9_12 - time_12_12
- + time_9_12 >= -999590.399618
+ + time_9_12 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_13: - 1000000 route_12_9_13 - time_12_13
- + time_9_13 >= -999590.399618
+ + time_9_13 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_14: - 1000000 route_12_9_14 - time_12_14
- + time_9_14 >= -999590.399618
+ + time_9_14 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_15: - 1000000 route_12_9_15 - time_12_15
- + time_9_15 >= -999590.399618
+ + time_9_15 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_16: - 1000000 route_12_9_16 - time_12_16
- + time_9_16 >= -999590.399618
+ + time_9_16 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_17: - 1000000 route_12_9_17 - time_12_17
- + time_9_17 >= -999590.399618
+ + time_9_17 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_18: - 1000000 route_12_9_18 - time_12_18
- + time_9_18 >= -999590.399618
+ + time_9_18 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_19: - 1000000 route_12_9_19 - time_12_19
- + time_9_19 >= -999590.399618
+ + time_9_19 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_2: - 1000000 route_12_9_2 - time_12_2
- + time_9_2 >= -999590.399618
+ + time_9_2 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_3: - 1000000 route_12_9_3 - time_12_3
- + time_9_3 >= -999590.399618
+ + time_9_3 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_4: - 1000000 route_12_9_4 - time_12_4
- + time_9_4 >= -999590.399618
+ + time_9_4 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_5: - 1000000 route_12_9_5 - time_12_5
- + time_9_5 >= -999590.399618
+ + time_9_5 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_6: - 1000000 route_12_9_6 - time_12_6
- + time_9_6 >= -999590.399618
+ + time_9_6 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_7: - 1000000 route_12_9_7 - time_12_7
- + time_9_7 >= -999590.399618
+ + time_9_7 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_8: - 1000000 route_12_9_8 - time_12_8
- + time_9_8 >= -999590.399618
+ + time_9_8 >= -999620.399618
 Time_Link_Order_12_to_9_Vehicle_9: - 1000000 route_12_9_9 - time_12_9
- + time_9_9 >= -999590.399618
+ + time_9_9 >= -999620.399618
 Time_Link_Order_13_to_10_Vehicle_0: - 1000000 route_13_10_0 + time_10_0
  - time_13_0 >= -999749.215991
 Time_Link_Order_13_to_10_Vehicle_1: - 1000000 route_13_10_1 + time_10_1
